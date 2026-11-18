@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--  Basic SEO Metadata -->
+    <title>aiFlash - Interactive AI & Edge ML Terminology Learning Tool</title>
+    <meta name="description" content="Master AI & Edge ML terminology using spaced repetition, interactive flashcards, and quizzes. Built for students and tech enthusiasts.">
+    <!-- meta keywords for ai and edge ml terminology -->
+    <meta name="keywords" content="Artificial Intelligence, Edge AI, Machine Learning, Computer Vision, Spaced Repetition, Neural Networks, Flashcards, AI Terms, aiFlash">
+    <meta name="author" content="Yasir Faur">
+    <meta name="robots" content="index, follow">
+
+    <!--  Canonical URL -->
+    <link rel="canonical" href="https://yasirfaur.github.io/aiFlash/" />
+
+    <!--  Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yasirfaur.github.io/aiFlash/">
+    <meta property="og:title" content="aiFlash - Learn ai and edge ml Terms Easily">
+    <meta property="og:description" content="An interactive tool for studying ai & edge ml terms using spaced repetition.">
+    <meta property="og:image" content="https://yasirfaur.github.io/aiFlash/assets/preview-image.png">
+
+    <!--  Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="aiFlash">
+    <meta name="twitter:description" content="Study ai & edge ml terminology with flashcards and quizzes.">
+    <meta name="twitter:image" content="https://yasirfaur.github.io/aiFlash/assets/preview-image.png">
+    <!-- Link external CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!--  Prevent favicon 404 error -->
+    <link rel="shortcut icon" href="#">
+</head>
+<body>
+
+    <!-- Header section with site title -->
+    <header>
+        <h1>aiFlash</h1>
+        <p class="tagline">Edge AI Concepts Simplified in a Flash</p>
+    </header>
+
+    <!-- Main content: search box and terms list -->
+    <main>
+
+        <!-- About Section -->
+        <div class="site-intro">
+            <p>Welcome to <strong>aiFlash</strong>. Exploring Artificial Intelligence and Edge AI comes with a massive wave of complex terms, metrics, and abbreviations that can feel overwhelming.</p>
+            <p>This site helps learners and developers quickly review, understand, and master AI concepts—one term at a time.</p>
+        </div>
+
+        <h2>Index <span id="term-count"></span></h2>
+
+        <!-- Search input field -->
+        <form onsubmit="event.preventDefault();">
+            <input type="text" id="search-input" placeholder="/ Search for a term ... [Ctrl + K]">
+        </form>
+
+        <!-- Ordered list for terms -->
+        <!-- HTML List with ID -->
+        <ol id="terms-list">
+            <li>
+                <a href="terms/vlan.html">VLAN</a>
+                <span class="term-desc">Virtual Local Area Network</span>
+            </li>
+            <li>
+                <a href="terms/wifi.html">WiFi</a>
+                <span class="term-desc">Wi-Fi</span>
+            </li>
+                                       
+        </ol>
+    </main>
+
+    <!-- Footer section with social links -->
+    <footer>
+       <!-- Social links as text buttons inside footer -->
+        <div>
+            <a href="https://www.facebook.com/PioneeersTech/" class="btn-link" target="_blank" rel="noopener noreferrer">FaceBook</a>
+            <a href="https://www.linkedin.com/in/yasir-faur-68b66713b/" class="btn-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.youtube.com/c/YasirFaur" class="btn-link" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://wa.me/905342694115" class="btn-link" target="_blank" rel="noopener noreferrer">WhatsApp</a>        
+        </div>
+    </footer>    
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

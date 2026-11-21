@@ -78,6 +78,12 @@ header {
     margin-top: 20px;
 }
 
+.term-image {
+    border-top: 2px solid #00bceb;
+    border-bottom: 2px solid #00bceb;    
+    border-radius: 6px;
+}
+
 /* Footer content centering */
 footer {
     text-align: center;

@@ -701,7 +701,7 @@ function checkStage5Answer(selectedIndex) {
         correctAnswers++;
 
         if (feedbackElem) {
-            feedbackElem.style.color = "#00F0FF";
+            feedbackElem.style.color = "#00ff37ab";
             feedbackElem.innerText = "correct answer";
         }
 
@@ -814,7 +814,7 @@ function checkStage6Answer() {
         correctAnswers++;
 
         if (feedbackElem) {
-            feedbackElem.style.color = "#28a745";
+            feedbackElem.style.color = "#00ff37ab";
             feedbackElem.innerText = "Correct answer!";
         }
 
@@ -1310,7 +1310,7 @@ function downloadAchievementCard() {
 
         //Save final image
         const link = document.createElement("a");
-        link.download = "Achievement_Card.png";
+        link.download = term_name + " " + userName + " " + idText + ".png";
         link.href = canvas.toDataURL("image/png");
         document.body.appendChild(link);
         link.click();

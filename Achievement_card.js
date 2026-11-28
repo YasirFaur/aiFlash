@@ -701,7 +701,7 @@ function checkStage5Answer(selectedIndex) {
         correctAnswers++;
 
         if (feedbackElem) {
-            feedbackElem.style.color = "#ffffff";
+            feedbackElem.style.color = "#00F0FF";
             feedbackElem.innerText = "correct answer";
         }
 
@@ -713,7 +713,7 @@ function checkStage5Answer(selectedIndex) {
     } else {
         // Show feedback for wrong choice
         if (feedbackElem) {
-            feedbackElem.style.color = "#ffffff";
+            feedbackElem.style.color = "#00F0FF";
             feedbackElem.innerText = "try again";
         }
     }

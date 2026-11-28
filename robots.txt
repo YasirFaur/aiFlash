@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yasirfaur.github.io/ciscoFlash/sitemap.xml
+Sitemap: https://yasirfaur.github.io/ aiFlash/sitemap.xml

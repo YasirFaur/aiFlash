@@ -544,7 +544,7 @@ input, textarea {
     text-align: left;
     margin-bottom: 0;
 }
-/* A2-B1: Subtle horizontal divider */
+/*   Subtle horizontal divider */
 .stats-divider {
     border: 0;
     height: 1px;
@@ -552,7 +552,7 @@ input, textarea {
     margin: 20px 0 10px 0;
 }
 
-/* A2-B1: Muted secondary text for statistics */
+/*   Muted secondary text for statistics */
 .stats-container {
     font-size: 0.85rem;
     color: #666;
@@ -563,7 +563,7 @@ input, textarea {
     color: #444;
 }
 
-/* A2-B1: Container style using Flexbox */
+/*   Container style using Flexbox */
 #statistics {
     display: flex;
     flex-wrap: wrap;
@@ -574,9 +574,9 @@ input, textarea {
     font-family: monospace, sans-serif;
 }
 
-/* A2-B1: Individual item style - prevents wrapping inside the item */
+/*   Individual item style - prevents wrapping inside the item */
 .stat-item {
-    white-space: nowrap; /* A2-B1: Prevent text inside item from wrapping */
+    white-space: nowrap; /*   Prevent text inside item from wrapping */
     background-color: #14254c;
     border-left: 1px solid #dcdfe6;
     border-right: 1px solid #dcdfe6;
@@ -586,10 +586,10 @@ input, textarea {
     color: #00F0FF;
 }
 
-/* A2-B1: Media query for small screen devices */
+/*   Media query for small screen devices */
 @media (max-width: 600px) {
     #statistics {
-        flex-direction: column; /* A2-B1: Stack items vertically on mobile */
+        flex-direction: column; /*   Stack items vertically on mobile */
         align-items: stretch;
         text-align: center;
     }

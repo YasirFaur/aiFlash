@@ -1,1 +1,1754 @@
-const _0x4d6c20=_0xcf04;(function(_0x4af98a,_0x1ad2c2){const _0x3b30ab=_0xcf04,_0x2bc909=_0x4af98a();while(!![]){try{const _0x1b1e32=parseInt(_0x3b30ab(0x21f))/0x1+-parseInt(_0x3b30ab(0x24b))/0x2+-parseInt(_0x3b30ab(0x16b))/0x3+-parseInt(_0x3b30ab(0x204))/0x4+parseInt(_0x3b30ab(0x1f3))/0x5+parseInt(_0x3b30ab(0x19a))/0x6*(parseInt(_0x3b30ab(0x182))/0x7)+parseInt(_0x3b30ab(0x1e4))/0x8*(parseInt(_0x3b30ab(0x242))/0x9);if(_0x1b1e32===_0x1ad2c2)break;else _0x2bc909['push'](_0x2bc909['shift']());}catch(_0x3b0d62){_0x2bc909['push'](_0x2bc909['shift']());}}}(_0x37da,0x7cebf));function _0xcf04(_0x46a5b2,_0x5303d8){_0x46a5b2=_0x46a5b2-0x136;const _0x37dae4=_0x37da();let _0xcf04ff=_0x37dae4[_0x46a5b2];return _0xcf04ff;}const globalSentencesPool=[_0x4d6c20(0x1b6),'Integrated\x20circuits\x20control\x20the\x20flow\x20of\x20current.',_0x4d6c20(0x238),'Power\x20supplies\x20stabilize\x20the\x20voltage\x20for\x20components.','Digital\x20signals\x20transition\x20between\x20high\x20and\x20low\x20states.'],post_header=[_0x4d6c20(0x1ea),_0x4d6c20(0x15b),_0x4d6c20(0x253),_0x4d6c20(0x1e0),_0x4d6c20(0x210)],post_footer=['A\x20precise\x20understanding\x20of\x20core\x20terminology\x20is\x20what\x20sets\x20true\x20network\x20professionals\x20apart.','Mastering\x20the\x20exact\x20meaning\x20behind\x20network\x20terms\x20is\x20the\x20key\x20to\x20effective\x20troubleshooting.',_0x4d6c20(0x192),_0x4d6c20(0x165),'Clarity\x20on\x20basic\x20networking\x20concepts\x20leads\x20to\x20faster,\x20smarter\x20technical\x20decision-making.',_0x4d6c20(0x22e),'Understanding\x20terms\x20deeply\x20transforms\x20a\x20beginner\x20into\x20a\x20confident\x20network\x20technician.','Small\x20concepts\x20compound\x20into\x20big\x20technical\x20skills.\x20Consistency\x20is\x20everything\x20in\x20IT\x20learning.','Don\x27t\x20just\x20memorize\x20definitions—understand\x20how\x20each\x20concept\x20moves\x20data\x20across\x20the\x20network.',_0x4d6c20(0x220)],post_hashtags=['#ciscoFlash\x20#VLAN\x20#WiFi\x20#IEEE\x20#IEEE_802_11b\x20#5G\x20#MIMO\x20#RFspectrum','#ciscoFlash\x20#WAN\x20#FlexConnect\x20#SD_Access\x20#HTTPS\x20#Bluetooth\x20#Dial_up\x20#2G',_0x4d6c20(0x185),_0x4d6c20(0x22b),_0x4d6c20(0x1c8),_0x4d6c20(0x20c),_0x4d6c20(0x162),_0x4d6c20(0x21b),_0x4d6c20(0x218),_0x4d6c20(0x168),_0x4d6c20(0x1c3),'#ciscoFlash\x20#Wireless\x20#Telecom\x20#NetworkSecurity\x20#SysAdmin\x20#CloudComputing',_0x4d6c20(0x233),_0x4d6c20(0x1bd),'#ciscoFlash\x20#NetworkingBasics\x20#NetworkTroubleshooting\x20#ComputerNetworks\x20#IT_Terms'],post_call_to_action=[_0x4d6c20(0x180),_0x4d6c20(0x146),_0x4d6c20(0x212),_0x4d6c20(0x1a0),'📌\x20Bookmark\x20#ciscoFlash\x20to\x20build\x20a\x20strong\x20foundation\x20in\x20IT!','🧠\x20Search\x20#ciscoFlash\x20to\x20sharpen\x20your\x20CCNA\x20&\x20networking\x20fundamentals!'];let globalTermDesc='',globalTermSentences=[],currentLineIndex=0x0,stage2Sentences=[],targetLongestWord='',stage3RemainingSentences=[],stage3TargetWord='',stage4CurrentIndex=0x0,stage4VisibleSentences=[],userName='',userEmail='',totalAttempts=0x0,correctAnswers=0x0,finalScorePercentage=0x0,card_id,score=0x0,term_name='term\x20name',notes='none',currentStage5Choices=[],correctStage5Index=-0x1,timerInterval=null,word_count=0x0,letters_count=0x0,sentence_count=0x0,read_time=0x0,complexity_score=0x0,complexity_level=_0x4d6c20(0x15d),complexity_tip=_0x4d6c20(0x1b9),test_duration=0x0,plain_text_length=0x0,final_result,result;const baseSecondsPerChar=0x3fc/0x220;let you_are_late=0x0;function speakText(_0xc2def8,_0x4f5207){const _0x12590f=_0x4d6c20;if(_0x12590f(0x252)in window){window[_0x12590f(0x252)][_0x12590f(0x23e)]();const _0x46eba7=new SpeechSynthesisUtterance(_0xc2def8);_0x46eba7['lang']=_0x12590f(0x16e),_0x46eba7[_0x12590f(0x234)]=0.7,_0x4f5207&&(_0x46eba7['onend']=_0x4f5207),window[_0x12590f(0x252)][_0x12590f(0x156)](_0x46eba7);}}function processCurrentLine(){const _0x21c412=_0x4d6c20,_0x44b3a1=document[_0x21c412(0x1bb)]('stage2-feedback'),_0x1ad425=document['getElementById']('longest-word-input'),_0x472936=document[_0x21c412(0x1bb)](_0x21c412(0x142));if(currentLineIndex<stage2Sentences[_0x21c412(0x20e)]){const _0x3204c9=stage2Sentences[currentLineIndex];targetLongestWord=getLongestWord(_0x3204c9);if(_0x472936)_0x472936['innerText']=_0x3204c9;_0x1ad425&&(_0x1ad425[_0x21c412(0x17d)]='',_0x1ad425[_0x21c412(0x1b1)]='',_0x1ad425[_0x21c412(0x24a)]=!![]);if(_0x44b3a1)_0x44b3a1[_0x21c412(0x1d6)]='';speakText(_0x3204c9,()=>{speakText('Type:\x20'+targetLongestWord,()=>{const _0x368783=_0xcf04;_0x1ad425&&(_0x1ad425[_0x368783(0x24a)]=![],_0x1ad425[_0x368783(0x1c9)](),_0x1ad425['placeholder']='Type:\x20'+targetLongestWord);});});}else{let _0x2ffac1=Math[_0x21c412(0x20d)](correctAnswers/totalAttempts*0x64);if(_0x472936)_0x472936[_0x21c412(0x1d6)]=_0x21c412(0x209)+_0x2ffac1+'%';const _0x5a51c0=document['getElementById'](_0x21c412(0x20f));if(_0x5a51c0)_0x5a51c0['style'][_0x21c412(0x216)]=_0x21c412(0x198);let _0x234a1e=_0x21c412(0x221);if(_0x2ffac1===0x64)_0x234a1e='Perfect\x20score!\x20Outstanding\x20work!';else{if(_0x2ffac1>=0x5a)_0x234a1e=_0x21c412(0x179);else{if(_0x2ffac1>=0x50)_0x234a1e='Great\x20job!';else{if(_0x2ffac1>=0x46)_0x234a1e=_0x21c412(0x181);else{if(_0x2ffac1>=0x3c)_0x234a1e=_0x21c412(0x160);else _0x2ffac1>=0x32?_0x234a1e=_0x21c412(0x174):_0x234a1e=_0x21c412(0x221);}}}}const _0xf077e5=typeof complexity_tip!==_0x21c412(0x1f5)&&complexity_tip?complexity_tip:_0x234a1e;if(_0x44b3a1)_0x44b3a1[_0x21c412(0x1d6)]=_0x21c412(0x1a9)+_0xf077e5;speakText('it\x20was\x20'+_0xf077e5,()=>{setTimeout(()=>{switchToStage3();},0x3e8);});}}function validateLongestWord(){const _0x50d43e=_0x4d6c20;totalAttempts++;const _0x3de7b3=document[_0x50d43e(0x1bb)](_0x50d43e(0x217)),_0x3ca34c=document[_0x50d43e(0x1bb)](_0x50d43e(0x193)),_0x4f2669=_0x3de7b3?_0x3de7b3[_0x50d43e(0x17d)][_0x50d43e(0x1db)]()[_0x50d43e(0x1d4)]():'';if(_0x4f2669===targetLongestWord['toLowerCase']()){correctAnswers++;if(_0x3ca34c)_0x3ca34c[_0x50d43e(0x1d6)]=_0x50d43e(0x1d3);currentLineIndex++,processCurrentLine();}else{if(_0x3ca34c)_0x3ca34c[_0x50d43e(0x1d6)]='Incorrect,\x20try\x20again.';}}function addNewLineAndProcess(){const _0x13e46f=_0x4d6c20,_0x1790cc=document[_0x13e46f(0x1bb)]('stage4-lines-container'),_0x52c3c6=document['getElementById'](_0x13e46f(0x1d1)),_0x4d44ae=document[_0x13e46f(0x1bb)]('stage4-feedback');if(stage4CurrentIndex<stage2Sentences[_0x13e46f(0x20e)]){stage4VisibleSentences[_0x13e46f(0x1b2)](stage2Sentences[stage4CurrentIndex]);_0x1790cc&&(_0x1790cc[_0x13e46f(0x196)]='',stage4VisibleSentences[_0x13e46f(0x153)](_0x5b0e4d=>{const _0x7b8f95=_0x13e46f,_0x16bd17=document[_0x7b8f95(0x202)](_0x7b8f95(0x249));_0x16bd17['innerText']=_0x5b0e4d,_0x16bd17[_0x7b8f95(0x23a)][_0x7b8f95(0x216)]=_0x7b8f95(0x22c),_0x16bd17['style'][_0x7b8f95(0x245)]='6px',_0x1790cc[_0x7b8f95(0x19c)](_0x16bd17);}));_0x52c3c6&&(_0x52c3c6['value']='',_0x52c3c6['placeholder']='',_0x52c3c6['disabled']=!![]);_0x4d44ae&&(_0x4d44ae[_0x13e46f(0x1d6)]='');const _0x181e07=stage4VisibleSentences[stage4VisibleSentences[_0x13e46f(0x20e)]-0x1]||'',_0xca05cf=stage4VisibleSentences[_0x13e46f(0x157)]('.\x20');speakText(_0xca05cf,()=>{speakText(_0x181e07,()=>{const _0x54ab18=_0xcf04;_0x52c3c6&&(_0x52c3c6[_0x54ab18(0x24a)]=![],_0x52c3c6[_0x54ab18(0x1c9)](),_0x52c3c6[_0x54ab18(0x1b1)]=_0x54ab18(0x1d0));});});}else switchToStage5();}function completeFinalAssessment(){const _0x37e35f=_0x4d6c20,_0x38e3ee=document['getElementById'](_0x37e35f(0x1ff)),_0x159c3c=document['getElementById']('term-display-box-stage5'),_0x4b5793=document[_0x37e35f(0x1bb)](_0x37e35f(0x241)),_0x429d02=document[_0x37e35f(0x1bb)]('stage-final-container'),_0x1f777c=document[_0x37e35f(0x1bb)](_0x37e35f(0x1f8)),_0x10a015=document[_0x37e35f(0x1bb)](_0x37e35f(0x229)),_0x360746=document[_0x37e35f(0x1bb)](_0x37e35f(0x164));if(_0x38e3ee)_0x38e3ee[_0x37e35f(0x23a)][_0x37e35f(0x216)]=_0x37e35f(0x198);if(_0x159c3c)_0x159c3c['style'][_0x37e35f(0x216)]=_0x37e35f(0x198);if(_0x4b5793)_0x4b5793[_0x37e35f(0x23a)][_0x37e35f(0x216)]=_0x37e35f(0x198);calculateFinalScore();_0x429d02&&(_0x429d02[_0x37e35f(0x23a)][_0x37e35f(0x216)]=_0x37e35f(0x22c),_0x1f777c&&(_0x1f777c[_0x37e35f(0x1d6)]=term_name),_0x10a015&&(_0x10a015[_0x37e35f(0x23a)]['display']=_0x37e35f(0x198)),_0x360746&&(_0x360746[_0x37e35f(0x23a)][_0x37e35f(0x216)]=_0x37e35f(0x198)));const _0x27a24a=document[_0x37e35f(0x1bb)](_0x37e35f(0x244));_0x27a24a&&(_0x27a24a[_0x37e35f(0x1d6)]=stopTimerAndGetTime()),speakText(_0x37e35f(0x18b));}function getRandomDistractors(_0x1df27b){const _0x39ba0f=_0x4d6c20,_0x4ba65d=globalSentencesPool[_0x39ba0f(0x170)](_0xb635f0=>_0xb635f0!==_0x1df27b),_0x31ed35=_0x4ba65d[_0x39ba0f(0x205)](()=>0.5-Math[_0x39ba0f(0x17a)]());return _0x31ed35[_0x39ba0f(0x1ee)](0x0,0x3);}function getRandomSentenceFromDesc(){const _0x549382=_0x4d6c20;if(globalTermSentences&&globalTermSentences['length']>0x0){if(globalTermSentences['length']===0x1)return globalTermSentences[0x0];const _0x5f5291=0x1,_0xf6bc2d=globalTermSentences[_0x549382(0x20e)]-0x1,_0x56385f=Math[_0x549382(0x1f2)](Math[_0x549382(0x17a)]()*(_0xf6bc2d-_0x5f5291+0x1))+_0x5f5291;return globalTermSentences[_0x56385f];}return _0x549382(0x1de);}function switchToStage2(){const _0x46e07c=_0x4d6c20,_0x347c31=document[_0x46e07c(0x219)](_0x46e07c(0x19d)),_0x3b6859=document[_0x46e07c(0x219)]('.stage2');_0x347c31&&_0x3b6859&&(_0x347c31[_0x46e07c(0x23a)]['display']=_0x46e07c(0x198),_0x3b6859[_0x46e07c(0x23a)][_0x46e07c(0x216)]=_0x46e07c(0x22c),startStage2());}function startStage2(){const _0x4c2e60=_0x4d6c20,_0x43ff83=document[_0x4c2e60(0x1bb)](_0x4c2e60(0x14b));_0x43ff83&&(_0x43ff83['style'][_0x4c2e60(0x216)]=_0x4c2e60(0x198));const _0x33a018=document['getElementById'](_0x4c2e60(0x243)),_0x2e727d=_0x33a018?_0x33a018[_0x4c2e60(0x17b)]('span'):[];stage2Sentences=[],_0x2e727d[_0x4c2e60(0x153)](_0x45ed38=>{const _0xfcc135=_0x4c2e60;_0x45ed38[_0xfcc135(0x1d6)][_0xfcc135(0x1db)]()!==''&&stage2Sentences[_0xfcc135(0x1b2)](_0x45ed38[_0xfcc135(0x1d6)][_0xfcc135(0x1db)]());}),currentLineIndex=0x0,stage2Sentences['length']>0x0?processCurrentLine():console[_0x4c2e60(0x18a)](_0x4c2e60(0x1d5));}function stage2(){const _0x2dbbe7=_0x4d6c20,_0x4439cd=document[_0x2dbbe7(0x1bb)](_0x2dbbe7(0x22a)),_0x2c8150=document[_0x2dbbe7(0x1bb)](_0x2dbbe7(0x217));_0x4439cd&&_0x4439cd[_0x2dbbe7(0x23b)](_0x2dbbe7(0x1a6),validateLongestWord),_0x2c8150&&_0x2c8150[_0x2dbbe7(0x23b)](_0x2dbbe7(0x236),_0x54a296=>{const _0x3172b8=_0x2dbbe7;_0x54a296[_0x3172b8(0x1e3)]===_0x3172b8(0x152)&&validateLongestWord();});}function stage3(){const _0x3efa4a=_0x4d6c20,_0x580953=document[_0x3efa4a(0x1bb)](_0x3efa4a(0x235)),_0x2bb149=document[_0x3efa4a(0x1bb)]('stage3-word-input');_0x580953&&_0x580953[_0x3efa4a(0x23b)](_0x3efa4a(0x1a6),validateStage3),_0x2bb149&&_0x2bb149[_0x3efa4a(0x23b)](_0x3efa4a(0x236),_0x40ec9c=>{const _0x30dc56=_0x3efa4a;_0x40ec9c[_0x30dc56(0x1e3)]===_0x30dc56(0x152)&&validateStage3();});}function switchToStage3(){const _0x39359f=_0x4d6c20,_0x1e4ef5=document[_0x39359f(0x1bb)](_0x39359f(0x203)),_0x299abd=document['getElementById']('term-display-box-stage3');_0x1e4ef5&&_0x299abd&&(_0x1e4ef5['style']['display']=_0x39359f(0x198),_0x299abd[_0x39359f(0x23a)][_0x39359f(0x216)]=_0x39359f(0x22c),startStage3());}function startStage3(){const _0x214dd1=_0x4d6c20;stage3RemainingSentences=[...stage2Sentences],speakText(_0x214dd1(0x145),()=>{processStage3Round();});}function processStage3Round(){const _0x1c488e=_0x4d6c20,_0x208fe6=document[_0x1c488e(0x1bb)](_0x1c488e(0x224)),_0x10ce6d=document[_0x1c488e(0x1bb)]('stage3-word-input'),_0x1206ac=document[_0x1c488e(0x1bb)]('stage3-feedback');if(stage3RemainingSentences['length']>0x0){_0x208fe6&&(_0x208fe6['innerHTML']='',stage3RemainingSentences[_0x1c488e(0x153)](_0x319082=>{const _0x5476e5=_0x1c488e,_0x773b10=document['createElement'](_0x5476e5(0x249));_0x773b10[_0x5476e5(0x1d6)]=_0x319082,_0x773b10['style'][_0x5476e5(0x216)]='block',_0x773b10[_0x5476e5(0x23a)][_0x5476e5(0x245)]=_0x5476e5(0x159),_0x208fe6[_0x5476e5(0x19c)](_0x773b10);}));const _0x4b96a9=stage3RemainingSentences[0x0];stage3TargetWord=getLongestWord(_0x4b96a9);_0x10ce6d&&(_0x10ce6d[_0x1c488e(0x17d)]='',_0x10ce6d[_0x1c488e(0x1b1)]='',_0x10ce6d[_0x1c488e(0x24a)]=!![]);if(_0x1206ac)_0x1206ac[_0x1c488e(0x1d6)]='';const _0x4c16fa=stage3RemainingSentences['join']('.\x20');speakText(_0x4c16fa,()=>{speakText(stage3TargetWord,()=>{const _0x586c75=_0xcf04;_0x10ce6d&&(_0x10ce6d[_0x586c75(0x24a)]=![],_0x10ce6d[_0x586c75(0x1c9)](),_0x10ce6d['placeholder']=_0x586c75(0x1b4)+stage3TargetWord);});});}else{let _0x399df9=Math[_0x1c488e(0x20d)](correctAnswers/totalAttempts*0x64);if(_0x208fe6)_0x208fe6[_0x1c488e(0x1d6)]=_0x1c488e(0x209)+_0x399df9+'%';let _0x3ff22d=_0x1c488e(0x221);if(_0x399df9===0x64)_0x3ff22d=_0x1c488e(0x1ec);else{if(_0x399df9>=0x5a)_0x3ff22d=_0x1c488e(0x179);else{if(_0x399df9>=0x50)_0x3ff22d=_0x1c488e(0x1aa);else{if(_0x399df9>=0x46)_0x3ff22d=_0x1c488e(0x181);else{if(_0x399df9>=0x3c)_0x3ff22d='Nice\x20try!';else _0x399df9>=0x32?_0x3ff22d=_0x1c488e(0x174):_0x3ff22d='Keep\x20practicing!';}}}}const _0x3cfdc3=document[_0x1c488e(0x1bb)](_0x1c488e(0x13c));if(_0x3cfdc3)_0x3cfdc3['style']['display']=_0x1c488e(0x198);if(_0x1206ac)_0x1206ac[_0x1c488e(0x1d6)]=_0x3ff22d+_0x1c488e(0x167);speakText(_0x3ff22d+_0x1c488e(0x167),()=>{setTimeout(()=>{switchToStage4();},0x3e8);});}}function validateStage3(){const _0x317c1b=_0x4d6c20;totalAttempts++;const _0x52e6e4=document['getElementById'](_0x317c1b(0x1c6)),_0x11e0a4=document[_0x317c1b(0x1bb)](_0x317c1b(0x139)),_0x1ab7a7=_0x52e6e4?_0x52e6e4[_0x317c1b(0x17d)][_0x317c1b(0x1db)]()['toLowerCase']():'';if(_0x1ab7a7===stage3TargetWord[_0x317c1b(0x1d4)]()){correctAnswers++;if(_0x11e0a4)_0x11e0a4[_0x317c1b(0x1d6)]=_0x317c1b(0x1d3);stage3RemainingSentences[_0x317c1b(0x24c)](),processStage3Round();}else{if(_0x11e0a4)_0x11e0a4[_0x317c1b(0x1d6)]='Incorrect,\x20try\x20again.';}}function switchToStage4(){const _0x5b3697=_0x4d6c20,_0x3cb9a6=document[_0x5b3697(0x1bb)](_0x5b3697(0x24f)),_0x3ec5fd=document['getElementById'](_0x5b3697(0x1ff));_0x3cb9a6&&_0x3ec5fd&&(_0x3cb9a6[_0x5b3697(0x23a)][_0x5b3697(0x216)]='none',_0x3ec5fd[_0x5b3697(0x23a)]['display']=_0x5b3697(0x22c),startStage4());}function startStage4(){const _0x6acd2b=_0x4d6c20;stage4CurrentIndex=0x0,stage4VisibleSentences=[],speakText(_0x6acd2b(0x17f),()=>{addNewLineAndProcess();});}function validateStage4(){const _0x5c20d2=_0x4d6c20;totalAttempts++;const _0x311aad=document[_0x5c20d2(0x1bb)]('stage4-sentence-input'),_0x2422f7=document[_0x5c20d2(0x1bb)](_0x5c20d2(0x1e8)),_0x3177fe=_0x311aad?_0x311aad['value'][_0x5c20d2(0x1db)]()['toLowerCase']():'',_0x33a71f=stage2Sentences[stage4CurrentIndex]?stage2Sentences[stage4CurrentIndex][_0x5c20d2(0x1db)]()[_0x5c20d2(0x1d4)]():'';if(_0x3177fe===_0x33a71f){correctAnswers++;if(_0x2422f7)_0x2422f7[_0x5c20d2(0x1d6)]=_0x5c20d2(0x1d3);stage4CurrentIndex++,addNewLineAndProcess();}else{if(_0x2422f7)_0x2422f7['innerText']=_0x5c20d2(0x1c5);}}function stage4(){const _0x5ea9a2=_0x4d6c20,_0x5eaf52=document[_0x5ea9a2(0x1bb)](_0x5ea9a2(0x15a)),_0x36b273=document[_0x5ea9a2(0x1bb)](_0x5ea9a2(0x1d1));_0x5eaf52&&_0x5eaf52[_0x5ea9a2(0x23b)](_0x5ea9a2(0x1a6),validateStage4),_0x36b273&&_0x36b273[_0x5ea9a2(0x23b)]('keypress',_0x3a11fa=>{const _0x555762=_0x5ea9a2;_0x3a11fa[_0x555762(0x1e3)]===_0x555762(0x152)&&validateStage4();});}function switchToStage5(){const _0x259c62=_0x4d6c20,_0x5b1dd8=document[_0x259c62(0x1bb)](_0x259c62(0x1ff)),_0x311d58=document[_0x259c62(0x1bb)]('term-display-box-stage5');_0x5b1dd8&&(_0x5b1dd8['style']['display']=_0x259c62(0x198)),_0x311d58&&(_0x311d58['style']['display']=_0x259c62(0x22c),startStage5());}function startStage5(){const _0x5bc7dc=_0x4d6c20,_0x4fe6db=document[_0x5bc7dc(0x1bb)](_0x5bc7dc(0x1f6));_0x4fe6db&&(_0x4fe6db[_0x5bc7dc(0x1d6)]=typeof term_name!=='undefined'?term_name:'Term\x20Name');const _0x32cced=getRandomSentenceFromDesc(),_0x1396c6=getRandomDistractors(_0x32cced),_0x496def=[_0x32cced,..._0x1396c6];currentStage5Choices=_0x496def['sort'](()=>0.5-Math[_0x5bc7dc(0x17a)]()),correctStage5Index=currentStage5Choices[_0x5bc7dc(0x1c4)](_0x32cced),currentStage5Choices['forEach']((_0x47bbba,_0x3819e0)=>{const _0x61927c=_0x5bc7dc,_0xf68e85=document['getElementById']('stage5-choice-'+_0x3819e0);_0xf68e85&&(_0xf68e85[_0x61927c(0x1d6)]=_0x47bbba);});const _0x377e07=document['getElementById'](_0x5bc7dc(0x207));_0x377e07&&(_0x377e07[_0x5bc7dc(0x1d6)]='');}function checkStage5Answer(_0x46b1ce){const _0x4dbe28=_0x4d6c20;totalAttempts++;const _0x5edc0e=document[_0x4dbe28(0x1bb)](_0x4dbe28(0x207));_0x46b1ce===correctStage5Index?(correctAnswers++,_0x5edc0e&&(_0x5edc0e[_0x4dbe28(0x23a)][_0x4dbe28(0x230)]=_0x4dbe28(0x150),_0x5edc0e[_0x4dbe28(0x1d6)]=_0x4dbe28(0x1e2)),setTimeout(()=>{switchToStage6();},0x4b0)):_0x5edc0e&&(_0x5edc0e['style']['color']=_0x4dbe28(0x150),_0x5edc0e['innerText']=_0x4dbe28(0x175));}function switchToStage6(){const _0x36853f=_0x4d6c20,_0xe76551=document[_0x36853f(0x1bb)]('term-display-box-stage5'),_0x5abd21=document[_0x36853f(0x1bb)](_0x36853f(0x241));_0xe76551&&(_0xe76551[_0x36853f(0x23a)][_0x36853f(0x216)]=_0x36853f(0x198)),_0x5abd21&&(_0x5abd21[_0x36853f(0x23a)][_0x36853f(0x216)]=_0x36853f(0x22c),currentStage6SentenceIndex=0x0,startStage6());}function startStage6(){const _0x2761ad=_0x4d6c20,_0x385086=document[_0x2761ad(0x1bb)]('stage6-term-title');_0x385086&&(_0x385086[_0x2761ad(0x1d6)]=typeof term_name!=='undefined'?term_name:_0x2761ad(0x1ca));if(globalTermSentences&&globalTermSentences['length']>0x0){const _0x1c9a24=globalTermSentences[currentStage6SentenceIndex];speakText(_0x1c9a24),currentMissingWord=getLongestWord(_0x1c9a24);const _0x15a533=_0x1c9a24[_0x2761ad(0x1ab)](currentMissingWord,_0x2761ad(0x20b)),_0xcd0837=document[_0x2761ad(0x1bb)](_0x2761ad(0x21a));_0xcd0837&&(_0xcd0837[_0x2761ad(0x1d6)]=_0x15a533);const _0x755f14=document[_0x2761ad(0x1bb)](_0x2761ad(0x177));_0x755f14&&(_0x755f14['innerText']='Sentence\x20'+(currentStage6SentenceIndex+0x1)+_0x2761ad(0x154)+globalTermSentences[_0x2761ad(0x20e)]);}const _0x71c694=document[_0x2761ad(0x1bb)](_0x2761ad(0x1e5));_0x71c694&&(_0x71c694[_0x2761ad(0x17d)]='',_0x71c694['focus'](),_0x71c694[_0x2761ad(0x149)]=function(_0x4248ed){const _0x94a063=_0x2761ad;_0x4248ed[_0x94a063(0x1e3)]===_0x94a063(0x152)&&checkStage6Answer();});const _0x44c610=document[_0x2761ad(0x1bb)](_0x2761ad(0x1af));_0x44c610&&(_0x44c610[_0x2761ad(0x1d6)]='');}function checkStage6Answer(){const _0x5bf930=_0x4d6c20,_0x2bd72d=document[_0x5bf930(0x1bb)]('stage6-user-input'),_0x27d70a=document[_0x5bf930(0x1bb)](_0x5bf930(0x1af));if(!_0x2bd72d)return;const _0x2afdfd=_0x2bd72d[_0x5bf930(0x17d)][_0x5bf930(0x1db)]()['toLowerCase'](),_0x46f946=currentMissingWord[_0x5bf930(0x1d4)]();totalAttempts++,_0x2afdfd===_0x46f946?(correctAnswers++,_0x27d70a&&(_0x27d70a['style'][_0x5bf930(0x230)]=_0x5bf930(0x232),_0x27d70a[_0x5bf930(0x1d6)]=_0x5bf930(0x16d)),currentStage6SentenceIndex++,setTimeout(()=>{const _0x50cf2f=_0x5bf930;currentStage6SentenceIndex<globalTermSentences[_0x50cf2f(0x20e)]?startStage6():completeFinalAssessment();},0x4b0)):_0x27d70a&&(_0x27d70a['style'][_0x5bf930(0x230)]=_0x5bf930(0x1be),_0x27d70a['innerText']=_0x5bf930(0x187)+currentMissingWord[_0x5bf930(0x21d)](0x0)+'\x27)');}function startTimer(){const _0x38a85e=_0x4d6c20;let _0x1c22f2=0x0;const _0x3df3b0=document[_0x38a85e(0x1bb)](_0x38a85e(0x229));if(!_0x3df3b0)return;timerInterval=setInterval(()=>{const _0x36e491=_0x38a85e;_0x1c22f2++,test_duration=_0x1c22f2;_0x1c22f2>you_are_late?(_0x3df3b0['style']['color']=_0x36e491(0x155),_0x3df3b0[_0x36e491(0x23a)][_0x36e491(0x226)]=_0x36e491(0x24d)):_0x3df3b0[_0x36e491(0x23a)][_0x36e491(0x230)]='';const _0xc1b062=Math['floor'](_0x1c22f2/0xe10),_0x128f5b=Math[_0x36e491(0x1f2)](_0x1c22f2%0xe10/0x3c),_0x1e7292=_0x1c22f2%0x3c,_0x6eed3c=String(_0xc1b062)[_0x36e491(0x176)](0x2,'0'),_0x23df82=String(_0x128f5b)[_0x36e491(0x176)](0x2,'0'),_0x56d865=String(_0x1e7292)[_0x36e491(0x176)](0x2,'0');_0x3df3b0['innerText']=_0x6eed3c+':'+_0x23df82+':'+_0x56d865;},0x3e8);}function stopTimerAndGetTime(){const _0x22d9ca=_0x4d6c20;timerInterval&&clearInterval(timerInterval);const _0x2c08bb=document[_0x22d9ca(0x1bb)](_0x22d9ca(0x229));return _0x2c08bb?_0x2c08bb[_0x22d9ca(0x1d6)]:_0x22d9ca(0x1f1);}function initSpeechSynthesis07(){const _0x3c1597=_0x4d6c20,_0x1d9014=document[_0x3c1597(0x1bb)](_0x3c1597(0x1ac)),_0x340557=document['getElementById'](_0x3c1597(0x243));if(_0x1d9014&&_0x340557&&_0x3c1597(0x252)in window){let _0x4b3d5f=new SpeechSynthesisUtterance();_0x4b3d5f[_0x3c1597(0x247)]=_0x3c1597(0x16e),_0x1d9014[_0x3c1597(0x23b)](_0x3c1597(0x1a6),_0x49f465=>{const _0x8008d7=_0x3c1597;_0x49f465['preventDefault'](),window[_0x8008d7(0x252)][_0x8008d7(0x16f)]?(window[_0x8008d7(0x252)][_0x8008d7(0x23e)](),_0x1d9014[_0x8008d7(0x1d6)]=_0x8008d7(0x1c0)):(_0x4b3d5f['text']=_0x340557[_0x8008d7(0x1d6)],_0x4b3d5f['rate']=0.7,_0x4b3d5f[_0x8008d7(0x208)]=()=>{const _0x3e83e2=_0x8008d7;_0x1d9014[_0x3e83e2(0x1d6)]=_0x3e83e2(0x1c0),switchToStage2();},_0x4b3d5f['onerror']=()=>{const _0x5ad075=_0x8008d7;_0x1d9014[_0x5ad075(0x1d6)]='\x20Stage\x201:\x20🔊\x20Listen\x20';},window[_0x8008d7(0x252)][_0x8008d7(0x156)](_0x4b3d5f),_0x1d9014[_0x8008d7(0x1d6)]='\x20Stage\x201:\x20⏹️\x20Stop\x20');});}}function load_data(){const _0x367f96=_0x4d6c20,_0x432bd7=sessionStorage[_0x367f96(0x13d)](_0x367f96(0x211));if(_0x432bd7){globalTermDesc=_0x432bd7;const _0x24514c=document[_0x367f96(0x1bb)](_0x367f96(0x243));if(_0x24514c){_0x24514c[_0x367f96(0x196)]=_0x432bd7,get_statistics(_0x432bd7);const _0x115c86=_0x24514c[_0x367f96(0x17b)](_0x367f96(0x249));globalTermSentences=Array[_0x367f96(0x240)](_0x115c86)[_0x367f96(0x161)](_0x4b8488=>_0x4b8488[_0x367f96(0x1d6)]['trim']()),_0x115c86[_0x367f96(0x153)](_0x3c972c=>{const _0x2b95dd=_0x367f96;_0x3c972c['style'][_0x2b95dd(0x216)]=_0x2b95dd(0x22c),_0x3c972c[_0x2b95dd(0x23a)][_0x2b95dd(0x245)]=_0x2b95dd(0x159);});}}get_term();}function analyzeTextComplexity(_0x33e76d,_0xb2e973,_0x4541cd,_0x2c283d){const _0x37dfe6=_0x4d6c20;if(!_0x33e76d||_0xb2e973===0x0)return{'score':0x0,'level':_0x37dfe6(0x1a7),'tip':_0x37dfe6(0x1d9)};const _0x35b6ef=_0x2c283d||0x1,_0x4a9f10=4.71*(_0x4541cd/_0xb2e973)+0.5*(_0xb2e973/_0x35b6ef)-21.43,_0xc6f460=Math['max'](0x0,parseFloat(_0x4a9f10[_0x37dfe6(0x18f)](0x2)));let _0x651963=_0x37dfe6(0x1a7),_0x542107=_0x37dfe6(0x1d9);if(_0xc6f460>0xe)_0x651963=_0x37dfe6(0x1eb),_0x542107=_0x37dfe6(0x213);else{if(_0xc6f460>=0xa)_0x651963='Advanced',_0x542107=_0x37dfe6(0x231);else _0xc6f460>=0x6&&(_0x651963=_0x37dfe6(0x20a),_0x542107='Clear\x20explanation,\x20take\x20your\x20time\x20to\x20understand\x20the\x20details.');}return{'score':_0xc6f460,'level':_0x651963,'tip':_0x542107};}function get_statistics(_0x4256ec){const _0x4ca487=_0x4d6c20,_0x12bba8=document[_0x4ca487(0x1bb)]('statistics'),_0xd33c41=document[_0x4ca487(0x1bb)](_0x4ca487(0x14d)),_0x29a4b2=document[_0x4ca487(0x202)](_0x4ca487(0x1b0));_0x29a4b2[_0x4ca487(0x196)]=_0x4256ec||'';const _0x17206d=(_0x29a4b2[_0x4ca487(0x183)]||_0x29a4b2[_0x4ca487(0x1d6)]||'')[_0x4ca487(0x1db)]();plain_text_length=_0x17206d[_0x4ca487(0x20e)],you_are_late=plain_text_length*baseSecondsPerChar;const _0x25515d=_0x17206d?_0x17206d[_0x4ca487(0x194)](/\s+/)[_0x4ca487(0x20e)]:0x0,_0x1b02d=_0x17206d['replace'](/\s+/g,'')['length'],_0x4b6a16=(_0x25515d/0x96)[_0x4ca487(0x18f)](0x2),_0x164096=_0x17206d?_0x17206d['split'](/[.!?\u061F\u06D4]+/)[_0x4ca487(0x170)](Boolean)[_0x4ca487(0x20e)]:0x0,_0x526f4f=analyzeTextComplexity(_0x17206d,_0x25515d,_0x1b02d,_0x164096);word_count=_0x25515d,letters_count=_0x1b02d,sentence_count=_0x164096,read_time=_0x4b6a16,complexity_score=_0x526f4f[_0x4ca487(0x1fb)],complexity_level=_0x526f4f[_0x4ca487(0x15d)],complexity_tip=_0x526f4f[_0x4ca487(0x1b9)],_0x12bba8&&(_0x12bba8[_0x4ca487(0x196)]='\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<span\x20class=\x22stat-item\x22>Complexity:\x20<strong>'+_0x526f4f[_0x4ca487(0x15d)]+_0x4ca487(0x191)+_0x25515d+_0x4ca487(0x1b8)+_0x1b02d+_0x4ca487(0x15e)+_0x164096+'</strong></span>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<span\x20class=\x22stat-item\x22>Read\x20Time:\x20<strong>'+_0x4b6a16+_0x4ca487(0x1d7)),_0xd33c41&&(_0xd33c41[_0x4ca487(0x183)]=_0x526f4f[_0x4ca487(0x1b9)]);}function analyzeTextComplexity(_0x16c565){const _0x1b3de9=_0x4d6c20,_0xa9684e=document[_0x1b3de9(0x202)](_0x1b3de9(0x1b0));_0xa9684e[_0x1b3de9(0x196)]=_0x16c565||'';const _0x410f5c=(_0xa9684e[_0x1b3de9(0x183)]||_0xa9684e[_0x1b3de9(0x1d6)]||'')[_0x1b3de9(0x1db)]();if(!_0x410f5c)return{'score':0x0,'level':_0x1b3de9(0x1a7),'tip':'Easy\x20to\x20read,\x20great\x20for\x20a\x20quick\x20review.'};const _0x454a15=_0x410f5c[_0x1b3de9(0x194)](/\s+/)[_0x1b3de9(0x20e)],_0x53f37b=_0x410f5c[_0x1b3de9(0x1ab)](/\s+/g,'')['length'],_0x5ab937=_0x410f5c['split'](/[.!?\u061F\u06D4]+/)['filter'](Boolean)[_0x1b3de9(0x20e)]||0x1,_0x2a4520=4.71*(_0x53f37b/_0x454a15)+0.5*(_0x454a15/_0x5ab937)-21.43,_0x2a3e2f=Math[_0x1b3de9(0x178)](0x0,parseFloat(_0x2a4520['toFixed'](0x2)));let _0x32869e=_0x1b3de9(0x1a7),_0x4fefdc=_0x1b3de9(0x1d9);if(_0x2a3e2f>0xe)_0x32869e=_0x1b3de9(0x1eb),_0x4fefdc=_0x1b3de9(0x213);else{if(_0x2a3e2f>=0xa)_0x32869e=_0x1b3de9(0x246),_0x4fefdc=_0x1b3de9(0x231);else _0x2a3e2f>=0x6&&(_0x32869e=_0x1b3de9(0x20a),_0x4fefdc=_0x1b3de9(0x1f7));}return{'score':_0x2a3e2f,'level':_0x32869e,'tip':_0x4fefdc};}function get_term(){const _0x2b2b41=_0x4d6c20,_0x2834c1=sessionStorage['getItem'](_0x2b2b41(0x1a5))||'',_0xada234=document['getElementById']('card-term-title');_0xada234['innerHTML']=_0x2834c1;const _0x483d3b=document[_0x2b2b41(0x202)]('div');_0x483d3b[_0x2b2b41(0x196)]=_0x2834c1;const _0x273daf=_0x483d3b['querySelectorAll'](_0x2b2b41(0x1cb));_0x273daf[_0x2b2b41(0x153)](_0x5dfd4b=>_0x5dfd4b[_0x2b2b41(0x237)]());let _0x13534e=_0x483d3b['textContent']||_0x483d3b[_0x2b2b41(0x1d6)]||'';term_name=_0x13534e['replace'](/\([^)]*\)/g,'')[_0x2b2b41(0x1db)]()||'++';}function downloadAchievementCard(){const _0x28c89e=_0x4d6c20;console[_0x28c89e(0x1a2)](_0x28c89e(0x1bf));const _0x4a7bf9=document[_0x28c89e(0x1bb)](_0x28c89e(0x16a)),_0x49f157=document[_0x28c89e(0x1bb)]('card-total-score'),_0x1f6e6e=document['getElementById'](_0x28c89e(0x244)),_0x422e85=document[_0x28c89e(0x219)](_0x28c89e(0x22d))||{'innerText':'2G'},_0x35bf73=_0x4a7bf9?_0x4a7bf9[_0x28c89e(0x1d6)]:_0x28c89e(0x23f),_0x311cd4=_0x1f6e6e?_0x1f6e6e[_0x28c89e(0x1d6)]:_0x28c89e(0x1f1),_0x2cb1f9=_0x422e85[_0x28c89e(0x1d6)]||'2G',_0x3a98b7=0x2,_0x287064=0x168*_0x3a98b7,_0x493a91=0x168*_0x3a98b7,_0x4b6067=document[_0x28c89e(0x202)](_0x28c89e(0x15c));_0x4b6067[_0x28c89e(0x13a)]=_0x287064,_0x4b6067[_0x28c89e(0x14a)]=_0x493a91;const _0x406995=_0x4b6067[_0x28c89e(0x141)]('2d');_0x406995[_0x28c89e(0x1a3)](),_0x406995[_0x28c89e(0x1c2)](_0x287064/0x2,_0x493a91/0x2,_0x287064/0x2-0x2,0x0,Math['PI']*0x2),_0x406995[_0x28c89e(0x1da)](),_0x406995[_0x28c89e(0x1f0)]();const _0x474d0f=new Image();_0x474d0f[_0x28c89e(0x222)]=window[_0x28c89e(0x1e7)]||CARD_BACKGROUND_BASE64,_0x474d0f[_0x28c89e(0x201)]=()=>{const _0x53ae3d=_0x28c89e;_0x406995[_0x53ae3d(0x189)](_0x474d0f,0x0,0x0,_0x287064,_0x493a91),_0x406995[_0x53ae3d(0x13f)]='#ffd700',_0x406995[_0x53ae3d(0x23c)]=0x1*_0x3a98b7,_0x406995['setLineDash']([0x4*_0x3a98b7,0x4*_0x3a98b7]),_0x406995[_0x53ae3d(0x1a3)](),_0x406995[_0x53ae3d(0x1c2)](0xb4*_0x3a98b7,0xb4*_0x3a98b7,0xb3*_0x3a98b7,0x0,Math['PI']*0x2),_0x406995[_0x53ae3d(0x1ce)](),_0x406995['setLineDash']([]),_0x406995[_0x53ae3d(0x13f)]='rgba(255,\x20215,\x200,\x200.4)',_0x406995['lineWidth']=0.8*_0x3a98b7,_0x406995[_0x53ae3d(0x1a3)](),_0x406995['arc'](0xb4*_0x3a98b7,0xb4*_0x3a98b7,0xa1*_0x3a98b7,0x0,Math['PI']*0x2),_0x406995[_0x53ae3d(0x1ce)](),_0x406995[_0x53ae3d(0x13f)]='rgba(255,\x20215,\x200,\x200.6)',_0x406995[_0x53ae3d(0x172)]([0x3*_0x3a98b7,0x3*_0x3a98b7]),_0x406995[_0x53ae3d(0x1a3)](),_0x406995[_0x53ae3d(0x1c2)](0xb4*_0x3a98b7,0xb4*_0x3a98b7,0x9b*_0x3a98b7,0x0,Math['PI']*0x2),_0x406995[_0x53ae3d(0x1ce)](),_0x406995['setLineDash']([]);const _0x45684e='¥\x20ciscoFlash\x20CREATED\x20BY\x20YASIR\x20FAUR\x202026\x20€\x20INVEST\x20TIME.\x20BUILD\x20SKILLS.\x20CREATE\x20VALUE\x20¥\x20VALUE\x20≈\x20(\x20TIME\x20)\x20×\x20(\x20LEARNING^2)\x20×\x20(\x20PRACTICE^3\x20)';drawSvgStyleCurvedText(_0x406995,_0x45684e,0xb4*_0x3a98b7,0xb4*_0x3a98b7,0xa8*_0x3a98b7);const _0x6041a7=new Date(),_0x5f88c1=_0x6041a7[_0x53ae3d(0x199)]()[_0x53ae3d(0x194)]('T')[0x0],_0x5d94eb=String(_0x6041a7[_0x53ae3d(0x1fa)]())[_0x53ae3d(0x176)](0x2,'0'),_0x1c8689=String(_0x6041a7[_0x53ae3d(0x1dc)]())[_0x53ae3d(0x176)](0x2,'0'),_0x110e6a=_0x5f88c1+_0x53ae3d(0x195)+_0x5d94eb+':'+_0x1c8689;_0x406995[_0x53ae3d(0x171)](),_0x406995[_0x53ae3d(0x138)]='bold\x20'+0x18*_0x3a98b7+_0x53ae3d(0x1ba),_0x406995[_0x53ae3d(0x1fc)]=0x4*_0x3a98b7+'px',_0x406995['textAlign']=_0x53ae3d(0x186),_0x406995['strokeStyle']=_0x53ae3d(0x13e),_0x406995['lineWidth']=0x2*_0x3a98b7,_0x406995[_0x53ae3d(0x225)]='round',_0x406995['strokeText'](_0x53ae3d(0x16c),0xb4*_0x3a98b7,0x52*_0x3a98b7),_0x406995[_0x53ae3d(0x1b7)]='#ffe600',_0x406995[_0x53ae3d(0x206)](_0x53ae3d(0x16c),0xb4*_0x3a98b7,0x52*_0x3a98b7),_0x406995[_0x53ae3d(0x138)]=0x10*_0x3a98b7+_0x53ae3d(0x1ba),_0x406995[_0x53ae3d(0x1fc)]=1.5*_0x3a98b7+'px',_0x406995[_0x53ae3d(0x13f)]='#000000',_0x406995[_0x53ae3d(0x23c)]=0x2*_0x3a98b7,_0x406995[_0x53ae3d(0x227)](_0x110e6a,0xb4*_0x3a98b7,0x6c*_0x3a98b7),_0x406995[_0x53ae3d(0x1b7)]=_0x53ae3d(0x1cf),_0x406995[_0x53ae3d(0x206)](_0x110e6a,0xb4*_0x3a98b7,0x6c*_0x3a98b7),_0x406995[_0x53ae3d(0x138)]=_0x53ae3d(0x1b3)+0x18*_0x3a98b7+_0x53ae3d(0x1ba),_0x406995[_0x53ae3d(0x1fc)]=0x3*_0x3a98b7+'px',_0x406995['strokeStyle']=_0x53ae3d(0x13e),_0x406995['lineWidth']=0x2*_0x3a98b7,_0x406995[_0x53ae3d(0x227)](_0x35bf73,0xb4*_0x3a98b7,0x8e*_0x3a98b7),_0x406995[_0x53ae3d(0x1b7)]=_0x53ae3d(0x166),_0x406995[_0x53ae3d(0x206)](_0x35bf73,0xb4*_0x3a98b7,0x8e*_0x3a98b7),_0x406995[_0x53ae3d(0x138)]='800\x20'+0x10*_0x3a98b7+_0x53ae3d(0x1ba),_0x406995['letterSpacing']=0x2*_0x3a98b7+'px',_0x406995[_0x53ae3d(0x13f)]='#000000',_0x406995[_0x53ae3d(0x23c)]=0x2*_0x3a98b7,_0x406995[_0x53ae3d(0x227)](_0x53ae3d(0x21c),0xb4*_0x3a98b7,0xac*_0x3a98b7),_0x406995['fillStyle']=_0x53ae3d(0x151),_0x406995[_0x53ae3d(0x206)](_0x53ae3d(0x21c),0xb4*_0x3a98b7,0xac*_0x3a98b7),_0x406995['font']=_0x53ae3d(0x1b3)+0x18*_0x3a98b7+'px\x20sans-serif',_0x406995[_0x53ae3d(0x1fc)]=0x4*_0x3a98b7+'px',_0x406995['strokeStyle']=_0x53ae3d(0x13e),_0x406995[_0x53ae3d(0x23c)]=0x2*_0x3a98b7,_0x406995[_0x53ae3d(0x227)](term_name,0xb4*_0x3a98b7,0xcc*_0x3a98b7),_0x406995[_0x53ae3d(0x1b7)]=_0x53ae3d(0x169),_0x406995['fillText'](term_name,0xb4*_0x3a98b7,0xcc*_0x3a98b7),_0x406995[_0x53ae3d(0x138)]='800\x20'+0x10*_0x3a98b7+_0x53ae3d(0x1ba),_0x406995['letterSpacing']=0x2*_0x3a98b7+'px',_0x406995[_0x53ae3d(0x13f)]='#000000',_0x406995[_0x53ae3d(0x23c)]=0x2*_0x3a98b7,_0x406995[_0x53ae3d(0x227)](_0x53ae3d(0x21e),0xb4*_0x3a98b7,0xe6*_0x3a98b7),_0x406995[_0x53ae3d(0x1b7)]=_0x53ae3d(0x151),_0x406995[_0x53ae3d(0x206)](_0x53ae3d(0x21e),0xb4*_0x3a98b7,0xe6*_0x3a98b7),_0x406995[_0x53ae3d(0x190)]();const _0x38e5f4=0xc8*_0x3a98b7,_0x26ac05=0x2e*_0x3a98b7,_0x1560e8=(_0x287064-_0x38e5f4)/0x2,_0x147bd8=0xf6*_0x3a98b7,_0x255aa6=0xa*_0x3a98b7;_0x406995[_0x53ae3d(0x1b7)]=_0x53ae3d(0x1c7),_0x406995[_0x53ae3d(0x1a3)](),_0x406995['roundRect'](_0x1560e8,_0x147bd8,_0x38e5f4,_0x26ac05,_0x255aa6),_0x406995[_0x53ae3d(0x163)](),_0x406995['strokeStyle']='#ffd700',_0x406995[_0x53ae3d(0x23c)]=0x1*_0x3a98b7,_0x406995['setLineDash']([0x3*_0x3a98b7,0x3*_0x3a98b7]),_0x406995[_0x53ae3d(0x1a3)](),_0x406995[_0x53ae3d(0x1f9)](_0x1560e8,_0x147bd8+_0x255aa6),_0x406995[_0x53ae3d(0x1e9)](_0x1560e8,_0x147bd8,_0x1560e8+_0x255aa6,_0x147bd8,_0x255aa6),_0x406995[_0x53ae3d(0x18d)](_0x1560e8+_0x38e5f4-_0x255aa6,_0x147bd8),_0x406995[_0x53ae3d(0x1e9)](_0x1560e8+_0x38e5f4,_0x147bd8,_0x1560e8+_0x38e5f4,_0x147bd8+_0x255aa6,_0x255aa6),_0x406995[_0x53ae3d(0x1ce)](),_0x406995[_0x53ae3d(0x1a3)](),_0x406995[_0x53ae3d(0x1f9)](_0x1560e8,_0x147bd8+_0x26ac05-_0x255aa6),_0x406995[_0x53ae3d(0x1e9)](_0x1560e8,_0x147bd8+_0x26ac05,_0x1560e8+_0x255aa6,_0x147bd8+_0x26ac05,_0x255aa6),_0x406995['lineTo'](_0x1560e8+_0x38e5f4-_0x255aa6,_0x147bd8+_0x26ac05),_0x406995['arcTo'](_0x1560e8+_0x38e5f4,_0x147bd8+_0x26ac05,_0x1560e8+_0x38e5f4,_0x147bd8+_0x26ac05-_0x255aa6,_0x255aa6),_0x406995[_0x53ae3d(0x1ce)](),_0x406995[_0x53ae3d(0x172)]([]),_0x406995[_0x53ae3d(0x13f)]=_0x53ae3d(0x1a4),_0x406995[_0x53ae3d(0x1a3)](),_0x406995[_0x53ae3d(0x1f9)](0xb4*_0x3a98b7,_0x147bd8+0x6*_0x3a98b7),_0x406995[_0x53ae3d(0x18d)](0xb4*_0x3a98b7,_0x147bd8+_0x26ac05-0x6*_0x3a98b7),_0x406995[_0x53ae3d(0x1ce)](),_0x406995[_0x53ae3d(0x171)](),_0x406995['textAlign']='center',_0x406995['fillStyle']=_0x53ae3d(0x1cf),_0x406995[_0x53ae3d(0x138)]=0x9*_0x3a98b7+_0x53ae3d(0x1ba),_0x406995[_0x53ae3d(0x206)](_0x53ae3d(0x22f),0x87*_0x3a98b7,_0x147bd8+0x10*_0x3a98b7),_0x406995[_0x53ae3d(0x1b7)]=_0x53ae3d(0x151),_0x406995[_0x53ae3d(0x138)]=_0x53ae3d(0x1b3)+0x11*_0x3a98b7+_0x53ae3d(0x1ba),final_result=result['finalGrade'],_0x406995[_0x53ae3d(0x206)](final_result+'%',0x87*_0x3a98b7,_0x147bd8+0x24*_0x3a98b7),_0x406995[_0x53ae3d(0x1b7)]=_0x53ae3d(0x1cf),_0x406995[_0x53ae3d(0x138)]=0x9*_0x3a98b7+'px\x20sans-serif',_0x406995[_0x53ae3d(0x206)](_0x53ae3d(0x18e),0xe1*_0x3a98b7,_0x147bd8+0x10*_0x3a98b7),_0x406995['fillStyle']=_0x53ae3d(0x151),_0x406995['font']=_0x53ae3d(0x1b3)+0x11*_0x3a98b7+_0x53ae3d(0x1ba),_0x406995[_0x53ae3d(0x206)](_0x311cd4,0xe1*_0x3a98b7,_0x147bd8+0x24*_0x3a98b7);const _0x137de2=card_id;_0x406995[_0x53ae3d(0x138)]=0xc*_0x3a98b7+_0x53ae3d(0x1ba),_0x406995['strokeStyle']='#000000',_0x406995['lineWidth']=0x2*_0x3a98b7,_0x406995[_0x53ae3d(0x227)](_0x137de2,0xb4*_0x3a98b7,0x13a*_0x3a98b7),_0x406995[_0x53ae3d(0x1b7)]=_0x53ae3d(0x14e),_0x406995[_0x53ae3d(0x206)](_0x137de2,0xb4*_0x3a98b7,0x13a*_0x3a98b7),_0x406995[_0x53ae3d(0x190)]();const _0x46769f=document[_0x53ae3d(0x202)]('a');_0x46769f['download']='Achievement_Card.png',_0x46769f[_0x53ae3d(0x250)]=_0x4b6067['toDataURL']('image/png'),document[_0x53ae3d(0x1cd)]['appendChild'](_0x46769f),_0x46769f[_0x53ae3d(0x1a6)](),document['body'][_0x53ae3d(0x1dd)](_0x46769f),sendCardToEmail(_0x110e6a,_0x35bf73,userEmail,term_name,score,_0x311cd4,_0x137de2,word_count,letters_count,sentence_count,read_time,complexity_score,complexity_level,complexity_tip,result[_0x53ae3d(0x1b5)],result['finalGrade'],result[_0x53ae3d(0x248)],notes);},_0x474d0f['onerror']=()=>{const _0x33fa02=_0x28c89e;alert(_0x33fa02(0x137));};}function _0x37da(){const _0x211448=['Complex\x20academic\x20text,\x20read\x20it\x20slowly\x20and\x20carefully.','status','DOMContentLoaded','display','longest-word-input','#ciscoFlash\x20#LSA\x20#DORA\x20#DUAL\x20#LSDB\x20#EGP\x20#BGP\x20#IGP','querySelector','stage6-sentence-text','#ciscoFlash\x20#FQDN\x20#SSH\x20#CLI\x20#SMTP\x20#FTP\x20#RAM\x20#CiscoIOS','has\x20successfully\x20completed','charAt','Achievement\x20Card','448052YqhbKW','Solid\x20fundamentals\x20today\x20will\x20make\x20complex\x20network\x20troubleshooting\x20effortless\x20tomorrow!','Keep\x20practicing!','src','shadowOffsetX','stage3-lines-container','lineJoin','fontWeight','strokeText','Networking\x20Term','test-timer','check-word-btn','#ciscoFlash\x20#TCP\x20#IP\x20#UDP\x20#MAC\x20#IPv6\x20#IPv4\x20#IPsec','block','#stage-final-container\x20span:nth-of-type(2)','Every\x20network\x20engineer\x20started\x20with\x20the\x20basics.\x20Keep\x20building\x20your\x20technical\x20core\x20every\x20day!','GRADE','color','Advanced\x20technical\x20content,\x20focus\x20on\x20the\x20key\x20terms.','#28a745','#ciscoFlash\x20#DataCenter\x20#NetworkAdmin\x20#ITInfrastructure\x20#TechLearning','rate','stage3-check-btn','keypress','remove','Microcontrollers\x20execute\x20instructions\x20step\x20by\x20step.','re-generate-post','style','addEventListener','lineWidth','Please\x20enter\x20a\x20valid\x20email\x20address.','cancel','User\x20Name','from','term-display-box-stage6','7392699yhLlzR','card-term-desc','card-total-time','marginBottom','Advanced','lang','expectedTimeSeconds','span','disabled','889032cLjMpN','shift','bold','hidden','term-display-box-stage3','href','card-total-score','speechSynthesis','Mastering\x20network\x20basics\x20is\x20essential\x20for\x20every\x20tech\x20professional.\x20Here\x20is\x20a\x20clear\x20breakdown\x20of\x20a\x20core\x20concept\x20to\x20boost\x20your\x20skills:','textBaseline','start-test-btn','Base64\x20string\x20inside\x20CARD_BACKGROUND_BASE64\x20is\x20missing\x20or\x20invalid!','font','stage3-feedback','width','toUpperCase','stage3-input-area','getItem','#000000','strokeStyle','fb_post_text','getContext','stage2-line-text','location','min','Welcome\x20to\x20Stage\x203','🔍\x20Follow\x20#ciscoFlash\x20to\x20master\x20core\x20IT\x20concepts\x20every\x20day!','shadowColor','Copied!\x20✅','onkeyup','height','Warning-banner','translate','advisory-note','rgba(255,\x20215,\x200,\x200.8)','shadowBlur','#ffffff','#ffd700','Enter','forEach','\x20of\x20','#4a5568','speak','join','toString','6px','stage4-check-btn','Strong\x20networking\x20skills\x20begin\x20with\x20mastering\x20core\x20terms.\x20Here\x20is\x20a\x20breakdown\x20of\x20an\x20important\x20concept\x20to\x20expand\x20your\x20IT\x20knowledge:','canvas','level','</strong></span>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<span\x20class=\x22stat-item\x22>Sentences:\x20<strong>','copy-fb-btn','Nice\x20try!','map','#ciscoFlash\x20#CPU\x20#DynamicNAT\x20#StaticNAT\x20#IMAP\x20#Telnet\x20#POP3\x20#RDP','fill','main-test-area','Understanding\x20the\x20precise\x20details\x20of\x20each\x20term\x20builds\x20a\x20rock-solid\x20foundation\x20for\x20your\x20IT\x20career.','#fff4b8','!\x20Stage\x203\x20completed.','#ciscoFlash\x20#ISIS\x20#RIPv2\x20#RIPv1\x20#ROM\x20#NVRAM\x20#RIP\x20#OSPF','#ffe600','card-user-name','1954806badHpj','ciscoFlash','Correct\x20answer!','en-US','speaking','filter','save','setLineDash','rotate','Fair\x20effort!','try\x20again','padStart','stage6-progress-text','max','Excellent\x20performance!','random','querySelectorAll','reload','value','send','Welcome\x20to\x20Stage\x204,\x20Cumulative\x20Building','👉\x20Search\x20#ciscoFlash\x20to\x20test\x20your\x20networking\x20skills!','Good\x20job!','14ybctIP','textContent','template_d8g6s6r','#ciscoFlash\x20#LAN\x20#OSI\x20#VXLAN\x20#VRF\x20#SaaS\x20#PaaS\x20#IaaS','center','Incorrect!\x20Try\x20again.\x20(Hint:\x20Starts\x20with\x20\x27','finalGrade','drawImage','error','Congratulations!\x20You\x20have\x20successfully\x20mastered\x20all\x20stages.','Failed\x20to\x20send\x20email,\x20status:','lineTo','INVESTED\x20TIME','toFixed','restore','</strong></span>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<span\x20class=\x22stat-item\x22>Words:\x20<strong>','Deep\x20technical\x20clarity\x20starts\x20with\x20knowing\x20your\x20fundamentals\x20inside\x20and\x20out.','stage2-feedback','split','\x20|\x20','innerHTML','ID:','none','toISOString','1589040SrbVrY','transform','appendChild','.stage1','card-date-time','user-fullname','🚀\x20Tap\x20#ciscoFlash\x20to\x20discover\x20more\x20daily\x20tech\x20terms\x20and\x20quizzes!','blur','log','beginPath','rgba(255,\x20215,\x200,\x200.4)','activeTermTitle','click','General','user-setup-card','it\x20was\x20','Great\x20job!','replace','speak-btn-07','Network\x20error\x20sending\x20email:','transition','stage6-feedback','div','placeholder','push','bold\x20','Type:\x20','timeScore','The\x20server\x20processes\x20incoming\x20data\x20requests\x20quickly.','fillStyle','</strong></span>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<span\x20class=\x22stat-item\x22>Letters:\x20<strong>','tip','px\x20sans-serif','getElementById','rotate(0deg)','#ciscoFlash\x20#CCNATraining\x20#LearnNetworking\x20#TechTips\x20#ITCareers','#dc3545','DOWNLOAD\x20BUTTON\x20CLICKED','\x20Stage\x201:\x20🔊\x20Listen\x20','isSecureContext','arc','#ciscoFlash\x20#EIGRP\x20#Dijkstra\x20#RoutingAndSwitching\x20#CCNA\x20#NetworkEngineering','indexOf','Incorrect,\x20try\x20again.','stage3-word-input','rgba(20,\x2037,\x2076,\x200.8)','#ciscoFlash\x20#IT\x20#Ethernet\x20#DHCP\x20#DNS\x20#NAT\x20#ARP\x20#STP','focus','Term\x20Title','span,\x20small,\x20em','preventDefault','body','stroke','rgba(255,\x20215,\x200,\x200.85)','Type\x20the\x20last\x20sentence...','stage4-sentence-input','transform\x200.3s\x20ease','Correct!','toLowerCase','No\x20spans\x20found\x20for\x20Stage\x202\x20processing.','innerText','\x20min</strong></span>\x0a\x20\x20\x20\x20\x20\x20\x20\x20','toTimeString','Easy\x20to\x20read,\x20great\x20for\x20a\x20quick\x20review.','closePath','trim','getMinutes','removeChild','Default\x20target\x20sentence.','middle','Every\x20great\x20IT\x20career\x20starts\x20with\x20solid\x20foundational\x20concepts.\x20Here\x20is\x20a\x20breakdown\x20of\x20an\x20important\x20networking\x20term\x20to\x20sharpen\x20your\x20expertise:','fb_post','correct\x20answer','key','8omqQmR','stage6-user-input','substring','CARD_BACKGROUND_BASE64','stage4-feedback','arcTo','Solid\x20IT\x20expertise\x20is\x20built\x20on\x20understanding\x20fundamental\x20concepts.\x20Here\x20is\x20a\x20key\x20networking\x20term\x20to\x20enhance\x20your\x20technical\x20knowledge:','Very\x20Advanced','Perfect\x20score!\x20Outstanding\x20work!','clipboard','slice','rotate(180deg)','clip','00:00:00','floor','55085TcRtBf','pathname','undefined','stage5-term-title','Clear\x20explanation,\x20take\x20your\x20time\x20to\x20understand\x20the\x20details.','card-title','moveTo','getHours','score','letterSpacing','textAlign','None','term-display-box-stage4','isInternalNav','onload','createElement','term-display-box-stage2','809452tKHXpi','sort','fillText','stage5-feedback','onend','Grade:\x20','Intermediate','________','#ciscoFlash\x20#PAT\x20#TTL\x20#ICMP\x20#PVSTplus\x20#RootPort\x20#DesignatedPort\x20#BridgeID','round','length','stage2-input-area','True\x20technical\x20confidence\x20comes\x20from\x20understanding\x20fundamental\x20IT\x20terms.\x20Here\x20is\x20a\x20quick\x20breakdown\x20of\x20a\x20key\x20concept\x20to\x20strengthen\x20your\x20knowledge:','activeTermDesc','💡\x20Explore\x20#ciscoFlash\x20to\x20challenge\x20your\x20network\x20engineering\x20knowledge!'];_0x37da=function(){return _0x211448;};return _0x37da();}function drawSvgStyleCurvedText(_0x4c2c6f,_0x2068f1,_0x4d22f5,_0x45f2ec,_0x4f92e3){const _0x37f3c2=_0x4d6c20;_0x4c2c6f[_0x37f3c2(0x171)](),_0x4c2c6f[_0x37f3c2(0x138)]='bold\x2016.4px\x20sans-serif',_0x4c2c6f[_0x37f3c2(0x1b7)]='rgba(255,\x20215,\x200,\x200.95)',_0x4c2c6f[_0x37f3c2(0x1fd)]=_0x37f3c2(0x186),_0x4c2c6f[_0x37f3c2(0x254)]=_0x37f3c2(0x1df),_0x4c2c6f[_0x37f3c2(0x147)]='#000000',_0x4c2c6f[_0x37f3c2(0x14f)]=0x4,_0x4c2c6f[_0x37f3c2(0x223)]=0x0,_0x4c2c6f['shadowOffsetY']=0x0,_0x4c2c6f[_0x37f3c2(0x13f)]=_0x37f3c2(0x13e),_0x4c2c6f[_0x37f3c2(0x23c)]=1.2;const _0x454092=Math['PI']*0x2,_0x661fa2=_0x454092/_0x2068f1[_0x37f3c2(0x20e)];for(let _0xe3996=0x0;_0xe3996<_0x2068f1[_0x37f3c2(0x20e)];_0xe3996++){const _0x4649cf=_0x2068f1[_0xe3996],_0x251558=_0xe3996*_0x661fa2-Math['PI']/0x2;_0x4c2c6f[_0x37f3c2(0x171)](),_0x4c2c6f[_0x37f3c2(0x14c)](_0x4d22f5,_0x45f2ec),_0x4c2c6f[_0x37f3c2(0x173)](_0x251558),_0x4c2c6f[_0x37f3c2(0x14c)](0x0,-_0x4f92e3),_0x4c2c6f[_0x37f3c2(0x227)](_0x4649cf,0x0,0x0),_0x4c2c6f[_0x37f3c2(0x206)](_0x4649cf,0x0,0x0),_0x4c2c6f[_0x37f3c2(0x190)]();}_0x4c2c6f[_0x37f3c2(0x190)]();}function calculateFinalScore(){const _0x498256=_0x4d6c20;totalAttempts>0x0?(finalScorePercentage=Math[_0x498256(0x20d)](correctAnswers/totalAttempts*0x64),score=finalScorePercentage):finalScorePercentage=0x0;result=calculateFinalGrade(finalScorePercentage,test_duration,plain_text_length,complexity_level);let _0x6a125b=result[_0x498256(0x188)][_0x498256(0x158)]()[_0x498256(0x176)](0x3,'0'),_0x2a76fd=new Date(),_0x3b61a2=_0x2a76fd['getFullYear']()[_0x498256(0x158)]()+(_0x2a76fd['getMonth']()+0x1)['toString']()[_0x498256(0x176)](0x2,'0')+_0x2a76fd['getDate']()['toString']()[_0x498256(0x176)](0x2,'0'),_0x45f35b=_0x2a76fd['toTimeString']()['substring'](0x0,0x8)[_0x498256(0x1ab)](/:/g,'')+_0x2a76fd['getMilliseconds']()[_0x498256(0x158)]()['padStart'](0x3,'0'),_0x394c5c=_0x498256(0x197)+_0x3b61a2+_0x45f35b+_0x6a125b;const _0x3c29ae=document[_0x498256(0x1bb)]('card-id-text');_0x3c29ae&&(_0x3c29ae['innerText']=_0x394c5c,card_id=_0x394c5c);const _0x193ae4=document['getElementById'](_0x498256(0x251));_0x193ae4&&(_0x193ae4[_0x498256(0x1d6)]=result['finalGrade']+'%');}async function sendCardToEmail(_0x3947bd,_0x19b3f6,_0x28d3d1,_0xde5470,_0xb8fe7b,_0x5e0a73,_0x31d1cc,_0x561f42,_0x41c6a6,_0x5e8c01,_0x264438,_0x27f76a,_0x4bba7b,_0x27d061,_0x1296a7,_0x1b30f0,_0x5f6e82,_0x332ef4){const _0xa2e281=_0x4d6c20,_0x522585={'id_text':_0x31d1cc,'user_name':_0x19b3f6,'user_email':_0x28d3d1,'term_name':_0xde5470,'user_score':_0xb8fe7b,'user_time':_0x5e0a73,'current_date_time':_0x3947bd,'word_count':_0x561f42,'letters_count':_0x41c6a6,'sentence_count':_0x5e8c01,'read_time':_0x264438,'complexity_score':_0x27f76a,'complexity_level':_0x4bba7b,'complexity_tip':_0x27d061,'time_score':_0x1296a7,'final_grade':_0x1b30f0,'expected_time_seconds':_0x5f6e82,'notes':_0x332ef4||_0xa2e281(0x1fe)};try{const _0x5ec3d7=await emailjs[_0xa2e281(0x17e)]('service_54og1jv',_0xa2e281(0x184),_0x522585);_0x5ec3d7[_0xa2e281(0x214)]===0xc8?console[_0xa2e281(0x1a2)]('Card\x20data\x20email\x20sent\x20successfully!'):console['error'](_0xa2e281(0x18c),_0x5ec3d7[_0xa2e281(0x214)]);}catch(_0x553cec){console[_0xa2e281(0x18a)](_0xa2e281(0x1ad),_0x553cec);}}function calculateFinalGrade(_0x270b65,_0x393918,_0x4eb8e2,_0x4dc456){const _0x3a1883=_0x4d6c20;let _0x3bd85d=0x1;if(_0x4dc456==='Very\x20Advanced')_0x3bd85d=1.25;else{if(_0x4dc456===_0x3a1883(0x246))_0x3bd85d=1.15;else _0x4dc456===_0x3a1883(0x20a)&&(_0x3bd85d=1.05);}const _0x471ee2=_0x4eb8e2*baseSecondsPerChar*_0x3bd85d,_0x24dc03=_0x471ee2/_0x393918*0x64,_0x364c76=Math[_0x3a1883(0x144)](0x64,Math[_0x3a1883(0x20d)](_0x24dc03)),_0x43dfba=Math[_0x3a1883(0x144)](0x64,Math[_0x3a1883(0x20d)]((_0x270b65+_0x364c76)/0x2));return{'timeScore':_0x364c76,'finalGrade':_0x43dfba,'expectedTimeSeconds':Math[_0x3a1883(0x20d)](_0x471ee2)};}function face_post(){const _0x5399b0=_0x4d6c20,_0x5f5806=sessionStorage[_0x5399b0(0x13d)](_0x5399b0(0x211)),_0x519cf1=sessionStorage['getItem'](_0x5399b0(0x1a5)),_0xe6a409=cleanHtmlTags(_0x5f5806),_0x1ca848=cleanHtmlTags(_0x519cf1),_0x463c1d=document['getElementById'](_0x5399b0(0x1e1)),_0x5e2fd4=document[_0x5399b0(0x1bb)](_0x5399b0(0x140));if(_0x5e2fd4){const _0x63479a=post_header[Math[_0x5399b0(0x1f2)](Math[_0x5399b0(0x17a)]()*post_header[_0x5399b0(0x20e)])],_0x4b65d2=post_footer[Math['floor'](Math[_0x5399b0(0x17a)]()*post_footer['length'])],_0x5a12b0=post_hashtags[Math['floor'](Math['random']()*post_hashtags[_0x5399b0(0x20e)])],_0x389c14=post_call_to_action[Math[_0x5399b0(0x1f2)](Math['random']()*post_call_to_action[_0x5399b0(0x20e)])];let _0x202869=getUserHashtag(userName);const _0x3dd5dc='🌐\x20'+(_0x1ca848||_0x5399b0(0x228))+'\x0a\x0a'+(_0x63479a+'\x0a\x0a')+((_0xe6a409||'')+'\x0a\x0a')+(_0x4b65d2+'\x0a\x0a')+(_0x389c14+'\x0a\x0a')+(_0x202869+'\x20'+_0x5a12b0)[_0x5399b0(0x1db)]();_0x5e2fd4[_0x5399b0(0x1d6)]=_0x3dd5dc;}_0x463c1d&&(_0x463c1d[_0x5399b0(0x23a)][_0x5399b0(0x216)]=_0x5399b0(0x22c));}function getUserHashtag(_0x108ab8){const _0x5c5a0b=_0x4d6c20;if(!_0x108ab8)return'';const _0x2dd957=_0x108ab8[_0x5c5a0b(0x1ab)](/[^a-zA-Z0-9]/g,'');return _0x2dd957?'#'+_0x2dd957:'';}function regenerate_post(){const _0x2fb402=_0x4d6c20;face_post();const _0x582a70=document[_0x2fb402(0x1bb)](_0x2fb402(0x239));_0x582a70&&(_0x582a70[_0x2fb402(0x23a)][_0x2fb402(0x19b)]=_0x2fb402(0x1ef),_0x582a70[_0x2fb402(0x23a)][_0x2fb402(0x1ae)]=_0x2fb402(0x1d2),setTimeout(()=>{const _0x2fafb7=_0x2fb402;_0x582a70[_0x2fafb7(0x23a)]['transform']=_0x2fafb7(0x1bc);},0x12c));}function copyFbPostText(){const _0x16674b=_0x4d6c20,_0x278490=document[_0x16674b(0x1bb)](_0x16674b(0x140)),_0x1b61c9=document[_0x16674b(0x1bb)](_0x16674b(0x15f));if(!_0x278490)return;const _0x47176e=_0x278490['innerText'];navigator[_0x16674b(0x1ed)]&&window[_0x16674b(0x1c1)]?navigator[_0x16674b(0x1ed)]['writeText'](_0x47176e)['then'](()=>showCopyFeedback(_0x1b61c9))['catch'](()=>fallbackCopyText(_0x47176e,_0x1b61c9)):fallbackCopyText(_0x47176e,_0x1b61c9);}function showCopyFeedback(_0x5eca30){const _0xb8de93=_0x4d6c20;if(!_0x5eca30)return;const _0x18cb0e=_0x5eca30[_0xb8de93(0x196)];_0x5eca30['innerHTML']=_0xb8de93(0x148),_0x5eca30['disabled']=!![],setTimeout(()=>{const _0x2160d9=_0xb8de93;_0x5eca30['innerHTML']=_0x18cb0e,_0x5eca30[_0x2160d9(0x24a)]=![];},0x7d0);}window[_0x4d6c20(0x200)]=![];function navigateHome(_0x24c5cc){const _0x4aad38=_0x4d6c20;if(_0x24c5cc)_0x24c5cc[_0x4aad38(0x1cc)]();window[_0x4aad38(0x200)]=!![];const _0x2507e2=window[_0x4aad38(0x143)][_0x4aad38(0x1f4)]['includes']('/terms/')?'../index.html':'index.html';window['location'][_0x4aad38(0x250)]=_0x2507e2;}function enforcePageFocus(){const _0x3f510e=_0x4d6c20;window[_0x3f510e(0x23b)](_0x3f510e(0x1a1),()=>{const _0x13f6c8=_0x3f510e;!window[_0x13f6c8(0x200)]&&window['location']['reload']();}),document[_0x3f510e(0x23b)]('visibilitychange',()=>{const _0x436019=_0x3f510e;document[_0x436019(0x24e)]&&!window['isInternalNav']&&window['location'][_0x436019(0x17c)]();});}function cleanHtmlTags(_0x2fea5c){const _0x32df86=_0x4d6c20;if(!_0x2fea5c)return'';let _0x1e8df5=_0x2fea5c['replace'](/<!--/g,'')[_0x32df86(0x1ab)](/-->/g,'');const _0x147791=document['createElement'](_0x32df86(0x1b0));return _0x147791['innerHTML']=_0x1e8df5,_0x147791['textContent']||_0x147791[_0x32df86(0x1d6)]||'';}document[_0x4d6c20(0x23b)](_0x4d6c20(0x215),()=>{const _0x3f7233=_0x4d6c20,_0xa26137=document[_0x3f7233(0x1bb)](_0x3f7233(0x19e));if(_0xa26137){const _0x289d9c=new Date(),_0x4cea4d=_0x289d9c[_0x3f7233(0x199)]()[_0x3f7233(0x194)]('T')[0x0],_0x1c1b12=_0x289d9c[_0x3f7233(0x1d8)]()[_0x3f7233(0x1e6)](0x0,0x5);_0xa26137[_0x3f7233(0x1d6)]=_0x4cea4d+'\x20|\x20'+_0x1c1b12;}const _0x4b71f4=document[_0x3f7233(0x1bb)](_0x3f7233(0x136)),_0x2a5ddc=document[_0x3f7233(0x1bb)](_0x3f7233(0x19f)),_0x3cf0bd=document[_0x3f7233(0x1bb)]('user-email'),_0x190513=document[_0x3f7233(0x1bb)](_0x3f7233(0x1a8)),_0x2828b1=document[_0x3f7233(0x1bb)]('main-test-area');_0x4b71f4&&_0x4b71f4[_0x3f7233(0x23b)](_0x3f7233(0x1a6),()=>{const _0x19bbdd=_0x3f7233,_0x532c5c=_0x2a5ddc?_0x2a5ddc[_0x19bbdd(0x17d)][_0x19bbdd(0x1db)]():'',_0x1f53c2=_0x532c5c[_0x19bbdd(0x1ab)](/[^a-zA-Z\s]/g,''),_0x4c578e=_0x1f53c2[_0x19bbdd(0x1d4)]()[_0x19bbdd(0x194)](/\s+/)[_0x19bbdd(0x170)](_0x513935=>_0x513935['length']>0x0)[_0x19bbdd(0x161)](_0x6eff30=>_0x6eff30[_0x19bbdd(0x21d)](0x0)[_0x19bbdd(0x13b)]()+_0x6eff30[_0x19bbdd(0x1ee)](0x1))['join']('\x20'),_0x17c87f=_0x3cf0bd?_0x3cf0bd['value']['trim']():'';if(!_0x4c578e||!_0x17c87f){alert('Please\x20fill\x20in\x20both\x20your\x20name\x20and\x20email\x20address.');return;}const _0x46df13=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;if(!_0x46df13['test'](_0x17c87f)){alert(_0x19bbdd(0x23d));_0x3cf0bd&&_0x3cf0bd[_0x19bbdd(0x1c9)]();return;}userName=_0x4c578e,userEmail=_0x17c87f;const _0x26a5af=document[_0x19bbdd(0x1bb)](_0x19bbdd(0x16a));_0x26a5af&&(_0x26a5af[_0x19bbdd(0x1d6)]=userName),_0x190513&&(_0x190513[_0x19bbdd(0x23a)][_0x19bbdd(0x216)]='none'),_0x2828b1&&(_0x2828b1[_0x19bbdd(0x23a)]['display']=_0x19bbdd(0x22c)),load_data(),face_post(),initSpeechSynthesis07(),startTimer(),stage2(),stage3(),stage4();}),enforcePageFocus();});
+// create an array of distractor sentences from ai term explanations
+const globalSentencesPool = [
+    // add a sentence explaining model quantization in edge ai
+    "Quantization reduces model size by converting weights into smaller integers.",
+    // add a sentence explaining convolutional layers in computer vision
+    "Convolutional layers detect edges and visual patterns inside input images.",
+    // add a sentence explaining overfitting during neural network training
+    "Overfitting happens when a model memorizes training data instead of learning.",
+    // add a sentence explaining reinforcement learning agents and rewards
+    "An agent learns optimal actions by receiving rewards inside an environment.",
+    // add a sentence explaining tokenization in natural language processing
+    "Tokenization splits raw text into smaller units like words or subwords."
+];
+
+// create an array of intro lines for ai flashcards
+const post_header = [
+    // first intro line about core ai concepts
+    "Strong AI skills start with clear core concepts. Here is a key AI term to build your knowledge:",
+    // second intro line about practical models and systems
+    "Practical AI begins with understanding how models work. Here is a clear breakdown of an important term:",
+    // third intro line about edge ai and smart devices
+    "Smart edge systems rely on core AI ideas. Here is a quick look at a key concept to boost your skills:",
+    // fourth intro line about technical foundations
+    "Solid technical growth comes from mastering AI basics. Here is a clear explanation of an important term:",
+    // fifth intro line about everyday engineering use
+    "Understanding AI terms helps you build better systems. Here is a short breakdown of a key concept:"
+];
+
+// create an array of footer lines for ai and edge ai posts
+const post_footer = [
+    // explain why clear ai terms help in real projects
+    "A clear grasp of core AI terms is what separates strong builders from guesswork.",
+    // connect term meaning to debugging models and systems
+    "Knowing the exact meaning of AI terms makes model debugging much easier.",
+    // highlight deep understanding of basic concepts
+    "Strong technical clarity comes from knowing your AI fundamentals inside out.",
+    // link term mastery to long-term engineering growth
+    "Understanding each concept well builds a solid base for your engineering path.",
+    // connect basics to better design choices
+    "Clear AI basics lead to faster and smarter system design choices.",
+    // start learner-focused closing lines
+    // remind learners that everyone starts with basics
+    "Every AI developer started with the basics. Keep building your skills every day.",
+    // show how clear concepts build confidence
+    "Clear concepts turn beginners into confident builders on real projects.",
+    // emphasize steady daily learning
+    "Small ideas add up to strong skills. Steady practice matters most in AI.",
+    // encourage understanding over rote memorization
+    "Do not just memorize terms; focus on how each idea works in practice.",
+    // link strong basics to easier future problem solving
+    "Solid basics today make complex AI and edge systems easier to solve tomorrow."
+];
+
+// define hashtag groups for ai and edge ai flashcards
+const post_hashtags = [
+    "#aiFlash #EdgeAI #TinyML #MachineLearning #DeepLearning #NeuralNetworks #Inference #Latency",
+    "#aiFlash #Quantization #Pruning #Distillation #ONNX #TensorFlowLite #CMSIS_NN #NPU",
+    "#aiFlash #CNN #RNN #LSTM #Transformer #Attention #ObjectDetection #ComputerVision",
+    "#aiFlash #MCU #ESP32 #STM32 #RaspberryPi #CortexM #SRAM #FlashMemory",
+    "#aiFlash #SupervisedLearning #UnsupervisedLearning #ReinforcementLearning #TransferLearning #FineTuning",
+    "#aiFlash #Dataset #Preprocessing #FeatureExtraction #Normalization #DataAugmentation #Labels",
+    "#aiFlash #Accuracy #Precision #Recall #F1Score #ConfusionMatrix #LossFunction #Overfitting",
+    "#aiFlash #GradientDescent #Backpropagation #ActivationFunction #ReLU #Softmax #BatchSize #Epoch",
+    "#aiFlash #SensorFusion #IMU #Accelerometer #AudioClassification #KeywordSpotting #TimeSeries",
+    "#aiFlash #MQTT #HTTP #REST #API #Telemetry #OTA #IoT",
+    "#aiFlash #EmbeddedSystems #Microcontrollers #EdgeComputing #HardwareAcceleration #LowPower",
+    "#aiFlash #ModelCompression #INT8 #FP16 #Benchmarking #Throughput #MemoryFootprint",
+    "#aiFlash #AITraining #EdgeInference #SmartSensors #IndustrialAI #PredictiveMaintenance",
+    "#aiFlash #LearnAI #TechFlashcards #AIConcepts #DeveloperNotes #EdgeML",
+    "#aiFlash #ArtificialIntelligence #MLOps #ModelDeployment #EmbeddedAI #AITerms"
+];
+
+// create an array of interactive call-to-action lines for ai flashcards
+const post_call_to_action = [
+    // invite users to search the hashtag to test their ai knowledge
+    "👉 Search #aiFlash to test your AI and Edge ML skills!",
+    // encourage following the tag for daily artificial intelligence concepts
+    "🔍 Follow #aiFlash to master core AI concepts every day!",
+    // prompt readers to explore more machine learning engineering terms
+    "💡 Explore #aiFlash to challenge your machine learning knowledge!",
+    // suggest tapping the tag for quick terms and interactive quizzes
+    "🚀 Tap #aiFlash to discover more daily AI terms and quizzes!",
+    // remind learners to save the hashtag to build strong fundamentals
+    "📌 Bookmark #aiFlash to build a strong foundation in AI!",
+    // invite developers to sharpen their neural network and edge ai basics
+    "🧠 Search #aiFlash to sharpen your AI & Edge ML fundamentals!"
+];
+
+//Global variables to store term description and sentences
+let globalTermDesc = "";
+let globalTermSentences = [];
+
+// Stage 2 Focus Test Logic (Line by line longest word validation)
+let currentLineIndex = 0;
+let stage2Sentences = [];
+let targetLongestWord = "";
+
+// Stage 3 Variables
+let stage3RemainingSentences = [];
+let stage3TargetWord = "";
+
+// Stage 4 Variables
+let stage4CurrentIndex = 0; // Track added line index
+let stage4VisibleSentences = []; // Cumulative array of sentences
+
+// Global variables to store user details
+let userName = "";
+let userEmail = "";
+
+// Track total attempts and correct answers across all stages
+let totalAttempts = 0;
+let correctAnswers = 0;
+let finalScorePercentage = 0;
+
+let card_id;
+let score = 0;
+let term_name = "term name";
+let notes = "none";
+//Global variables to track stage choices and correct index
+let currentStage5Choices = [];
+let correctStage5Index = -1;
+
+let timerInterval = null;
+
+//statistics
+let word_count = 0;
+let letters_count = 0;
+let sentence_count = 0;
+let read_time = 0;
+let complexity_score = 0;
+let complexity_level = "level";
+let complexity_tip = "tip";
+let test_duration = 0;
+let plain_text_length = 0;
+let final_result;
+let result;
+
+//Personal baseline speed derived from 3 test runs
+const baseSecondsPerChar = 1020 / 544; // 1.875 sec/char
+let you_are_late = 0;
+
+// Speak a specific text using SpeechSynthesis
+function speakText(text, onEndCallback) {
+    if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+        
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'en-US';
+        utterance.rate = 0.7;
+
+        if (onEndCallback) {
+            utterance.onend = onEndCallback;
+        }
+
+        window.speechSynthesis.speak(utterance);
+    }
+}
+
+// Render line, speak text, and show longest word as placeholder for quick warm-up response
+function processCurrentLine() {
+    const feedbackEl = document.getElementById("stage2-feedback");
+    const inputEl = document.getElementById("longest-word-input");
+    const lineDisplay = document.getElementById("stage2-line-text");
+
+    if (currentLineIndex < stage2Sentences.length) {
+        const currentSentence = stage2Sentences[currentLineIndex];
+        
+        targetLongestWord = getLongestWord(currentSentence);        
+        if (lineDisplay) lineDisplay.innerText = currentSentence;
+        if (inputEl) {
+            inputEl.value = "";        
+            inputEl.placeholder = "";
+            inputEl.disabled = true;
+        }
+        if (feedbackEl) feedbackEl.innerText = "";
+
+        // Speak sentence first, then speak prompt and enable input
+        speakText(currentSentence, () => {
+            speakText(`Type: ${targetLongestWord}`, () => {
+                if (inputEl) {
+                    inputEl.disabled = false;
+                    inputEl.focus();
+                    inputEl.placeholder = `Type: ${targetLongestWord}`;
+                }
+            });
+        });
+    } else {
+        //   Calculate and display formatted grade
+        let current_grade = Math.round((correctAnswers / totalAttempts) * 100);
+        if (lineDisplay) lineDisplay.innerText = `Grade: ${current_grade}%`;
+
+        //   Hide stage 2 input area
+        const inputArea = document.getElementById("stage2-input-area");
+        if (inputArea) inputArea.style.display = "none";
+
+        // Select appropriate feedback message depending on score brackets
+        let performanceMessage = "Keep practicing!";
+
+        if (current_grade === 100) {
+            performanceMessage = "Perfect score! Outstanding work!";
+        } else if (current_grade >= 90) {
+            performanceMessage = "Excellent performance!";
+        } else if (current_grade >= 80) {
+            performanceMessage = "Great job!";
+        } else if (current_grade >= 70) {
+            performanceMessage = "Good job!";
+        } else if (current_grade >= 60) {
+            performanceMessage = "Nice try!";
+        } else if (current_grade >= 50) {
+            performanceMessage = "Fair effort!";
+        } else {
+            performanceMessage = "Keep practicing!";
+        }
+
+        //   Speak advisory tip then transition to stage 3
+        const tipToSpeak = typeof complexity_tip !== "undefined" && complexity_tip ? complexity_tip : performanceMessage;
+        if (feedbackEl) feedbackEl.innerText = `it was ${tipToSpeak}`;
+        speakText(`it was ${tipToSpeak}`, () => {
+            setTimeout(() => {
+                switchToStage3();
+            }, 1000);
+        });
+    }
+}
+
+// Validate Stage 2 answer and handle attempt counters
+function validateLongestWord() {
+    totalAttempts++;
+
+    const inputEl = document.getElementById("longest-word-input");
+    const feedbackEl = document.getElementById("stage2-feedback");
+    const userAnswer = inputEl ? inputEl.value.trim().toLowerCase() : "";
+
+    if (userAnswer === targetLongestWord.toLowerCase()) {
+        correctAnswers++;
+        if (feedbackEl) feedbackEl.innerText = "Correct!";
+        currentLineIndex++;
+        processCurrentLine();
+    } else {
+        if (feedbackEl) feedbackEl.innerText = "Incorrect, try again.";
+    }
+}
+
+// Add next line, update container, and speak full visible text
+function addNewLineAndProcess() {
+    // Get DOM elements
+    const linesContainer = document.getElementById("stage4-lines-container");
+    const inputEl = document.getElementById("stage4-sentence-input");
+    const feedbackEl = document.getElementById("stage4-feedback");
+
+    // Check if index is within sentence array bounds
+    if (stage4CurrentIndex < stage2Sentences.length) {
+        stage4VisibleSentences.push(stage2Sentences[stage4CurrentIndex]);
+
+        // Render sentences list
+        if (linesContainer) {
+            linesContainer.innerHTML = "";
+            stage4VisibleSentences.forEach(sentence => {
+                const span = document.createElement("span");
+                span.innerText = sentence;
+                span.style.display = "block";
+                span.style.marginBottom = "6px";
+                linesContainer.appendChild(span);
+            });
+        }
+
+        //Reset input element state
+        if (inputEl) {
+            inputEl.value = "";
+            inputEl.placeholder = "";
+            inputEl.disabled = true;
+        }
+
+        // Clear feedback text
+        if (feedbackEl) {
+            feedbackEl.innerText = "";
+        }
+
+        //Get last added sentence safely
+        const lastSentence = stage4VisibleSentences[stage4VisibleSentences.length - 1] || "";
+
+        // Read visible text aloud
+        const textToRead = stage4VisibleSentences.join(". ");
+        speakText(textToRead, () => {
+            speakText(lastSentence, () => {
+                if (inputEl) {
+                    inputEl.disabled = false;
+                    inputEl.focus();
+                    inputEl.placeholder = "Type the last sentence...";
+                }
+            });
+        });
+
+    } else {
+            switchToStage5();
+    }
+}
+
+// Final completion function to stop test and show Achievement Card
+function completeFinalAssessment() {
+    //   Get DOM elements for test UI and card
+    const stage4Box = document.getElementById("term-display-box-stage4");
+    const stage5Box = document.getElementById("term-display-box-stage5");
+    const stage6Box = document.getElementById("term-display-box-stage6");
+    
+    const finalBox = document.getElementById("stage-final-container");        
+    const card_title = document.getElementById("card-title");
+    const timer_div = document.getElementById("test-timer");
+    const tests_area = document.getElementById("main-test-area");
+
+    //   Hide any active stage box safely
+    if (stage4Box) stage4Box.style.display = "none";
+    if (stage5Box) stage5Box.style.display = "none";
+    if (stage6Box) stage6Box.style.display = "none";
+    
+    //   Calculate final score across all stages
+    calculateFinalScore();
+
+    //   Display Achievement Card container and Facebook post block
+    if (finalBox) {
+        //   Show main container first
+        finalBox.style.display = "block";
+
+        if (card_title) {
+            //   Update card title text
+            card_title.innerText = term_name;
+        }
+
+        if (timer_div) {
+            //   Hide timer container
+            timer_div.style.display = "none";
+        }
+
+        if (tests_area) {
+            //   Hide tests area
+            tests_area.style.display = "none";
+        }
+    }
+
+
+    //   Stop timer and set card total time
+    const certTimeElement = document.getElementById("card-total-time");
+    if (certTimeElement) {
+        certTimeElement.innerText = stopTimerAndGetTime();
+    }
+
+    
+
+    //   Read congratulations message
+    speakText("Congratulations! You have successfully mastered all stages.");
+}
+
+
+
+//Synchronous function to pick 3 random distractors
+function getRandomDistractors(correctSentence) {
+    // Filter out correct sentence to prevent duplicates
+    const pool = globalSentencesPool.filter(sentence => sentence !== correctSentence);
+
+    //Shuffle array and return 3 items
+    const shuffled = pool.sort(() => 0.5 - Math.random());
+    return shuffled.slice(0, 3);
+}
+
+//   Get a random sentence from term description excluding the first sentence if multiple exist
+function getRandomSentenceFromDesc() {
+    //   Check if sentences array exists and is not empty
+    if (globalTermSentences && globalTermSentences.length > 0) {
+        
+        //   If there is only one sentence, return it directly
+        if (globalTermSentences.length === 1) {
+            return globalTermSentences[0];
+        }
+
+        //   If there are multiple sentences, pick randomly from index 1 to the end
+        const minIndex = 1;
+        const maxIndex = globalTermSentences.length - 1;
+        const randomIndex = Math.floor(Math.random() * (maxIndex - minIndex + 1)) + minIndex;
+
+        return globalTermSentences[randomIndex];
+    }
+
+    //   Fallback string if array is empty or missing
+    return "Default target sentence.";
+}
+
+// Function to handle switching elements between Stage 1 and Stage 2
+function switchToStage2() {
+    const stage1Box = document.querySelector('.stage1');
+    const stage2Box = document.querySelector('.stage2');
+
+    if (stage1Box && stage2Box) {
+        stage1Box.style.display = 'none';
+        stage2Box.style.display = 'block';
+        startStage2();
+    }
+}
+
+// Extract lines and prepare Stage 2
+function startStage2() {
+    // Hide warning banner
+    const warningBanner = document.getElementById("Warning-banner");
+    if (warningBanner) {
+        warningBanner.style.display = "none";
+    }
+
+    const descContainer = document.getElementById("card-term-desc");
+    const spans = descContainer ? descContainer.querySelectorAll("span") : [];
+
+    // Extract clean sentences from rendered HTML spans
+    stage2Sentences = [];
+    spans.forEach(span => {
+        if (span.innerText.trim() !== "") {
+            stage2Sentences.push(span.innerText.trim());
+        }
+    });
+
+    currentLineIndex = 0;
+
+    if (stage2Sentences.length > 0) {
+        processCurrentLine();
+    } else {
+        console.error("No spans found for Stage 2 processing.");
+    }
+}
+
+// Stage 2 initialization function
+function stage2() {
+    const checkBtn = document.getElementById("check-word-btn");
+    const inputEl = document.getElementById("longest-word-input");
+
+    if (checkBtn) {
+        checkBtn.addEventListener("click", validateLongestWord);
+    }
+
+    if (inputEl) {
+        inputEl.addEventListener("keypress", (e) => {
+            if (e.key === "Enter") {
+                validateLongestWord();
+            }
+        });
+    }
+}
+
+// Stage 3 initialization function
+function stage3(){
+    const checkBtnStage3 = document.getElementById("stage3-check-btn");
+    const inputElStage3 = document.getElementById("stage3-word-input");
+
+    if (checkBtnStage3) {
+        checkBtnStage3.addEventListener("click", validateStage3);
+    }
+
+    if (inputElStage3) {
+        inputElStage3.addEventListener("keypress", (e) => {
+            if (e.key === "Enter") {
+                validateStage3();
+            }
+        });
+    }
+}
+
+// Function to switch interface from Stage 2 to Stage 3
+function switchToStage3() {
+    const stage2Box = document.getElementById("term-display-box-stage2");
+    const stage3Box = document.getElementById("term-display-box-stage3");
+
+    if (stage2Box && stage3Box) {
+        stage2Box.style.display = "none";
+        stage3Box.style.display = "block";
+        startStage3();
+    }
+}
+
+// Stage 3 initial function
+function startStage3() {
+    stage3RemainingSentences = [...stage2Sentences];
+
+    speakText("Welcome to Stage 3", () => {
+        processStage3Round();
+    });
+}
+
+// Render remaining lines, find target word from line 1, and speak full text
+function processStage3Round() {
+    const linesContainer = document.getElementById("stage3-lines-container");
+    const inputEl = document.getElementById("stage3-word-input");
+    const feedbackEl = document.getElementById("stage3-feedback");
+
+    if (stage3RemainingSentences.length > 0) {
+        if (linesContainer) {
+            linesContainer.innerHTML = "";
+            stage3RemainingSentences.forEach(sentence => {
+                const span = document.createElement("span");
+                span.innerText = sentence;
+                span.style.display = "block";
+                span.style.marginBottom = "6px";
+                linesContainer.appendChild(span);
+            });
+        }
+
+        const firstLine = stage3RemainingSentences[0];
+        stage3TargetWord = getLongestWord(firstLine);
+
+        if (inputEl) {
+            inputEl.value = "";
+            inputEl.placeholder = "";
+            inputEl.disabled = true;
+        }
+        if (feedbackEl) feedbackEl.innerText = "";
+
+        const fullTextToRead = stage3RemainingSentences.join(". ");
+        speakText(fullTextToRead, () => {
+            speakText(stage3TargetWord, () => {
+                if (inputEl) {
+                    inputEl.disabled = false;
+                    inputEl.focus();
+                    inputEl.placeholder = `Type: ${stage3TargetWord}`;
+                }
+            });
+        });
+    } else {
+        //Calculate and display formatted grade
+        let current_grade = Math.round((correctAnswers / totalAttempts) * 100);
+        // Stage 3 Complete -> Switch to Stage 4
+        if (linesContainer) linesContainer.innerText = `Grade: ${current_grade}%`;
+
+        // Select appropriate feedback message depending on score brackets
+        let performanceMessage = "Keep practicing!";
+
+        if (current_grade === 100) {
+            performanceMessage = "Perfect score! Outstanding work!";
+        } else if (current_grade >= 90) {
+            performanceMessage = "Excellent performance!";
+        } else if (current_grade >= 80) {
+            performanceMessage = "Great job!";
+        } else if (current_grade >= 70) {
+            performanceMessage = "Good job!";
+        } else if (current_grade >= 60) {
+            performanceMessage = "Nice try!";
+        } else if (current_grade >= 50) {
+            performanceMessage = "Fair effort!";
+        } else {
+            performanceMessage = "Keep practicing!";
+        }
+
+        const inputArea = document.getElementById("stage3-input-area");
+        if (inputArea) inputArea.style.display = "none";
+        if (feedbackEl) feedbackEl.innerText = `${performanceMessage}! Stage 3 completed.`;
+        speakText(`${performanceMessage}! Stage 3 completed.`, () => {
+            setTimeout(() => {
+                switchToStage4();
+            }, 1000);
+        });
+    }
+}
+
+//   Validate Stage 3 answer and handle attempt counters
+function validateStage3() {
+    totalAttempts++;
+
+    const stage3Input = document.getElementById("stage3-word-input");
+    const feedbackEl = document.getElementById("stage3-feedback");
+    const userAnswer = stage3Input ? stage3Input.value.trim().toLowerCase() : "";
+
+    if (userAnswer === stage3TargetWord.toLowerCase()) {
+        correctAnswers++;
+        if (feedbackEl) feedbackEl.innerText = "Correct!";
+        stage3RemainingSentences.shift(); // Remove completed sentence
+        processStage3Round();
+    } else {
+        if (feedbackEl) feedbackEl.innerText = "Incorrect, try again.";
+    }
+}
+
+// Function to switch interface from Stage 3 to Stage 4
+function switchToStage4() {
+    const stage3Box = document.getElementById("term-display-box-stage3");
+    const stage4Box = document.getElementById("term-display-box-stage4");
+
+    if (stage3Box && stage4Box) {
+        stage3Box.style.display = "none";
+        stage4Box.style.display = "block";
+        startStage4();
+    }
+}
+
+// Stage 4 initial function
+function startStage4() {
+    stage4CurrentIndex = 0;
+    stage4VisibleSentences = [];
+    
+    speakText("Welcome to Stage 4, Cumulative Building", () => {
+        addNewLineAndProcess();
+    });
+}
+
+//Validate Stage 4 answer and handle attempt counters
+function validateStage4() {
+    totalAttempts++;
+
+    const stage4Input = document.getElementById("stage4-sentence-input");
+    const feedbackEl = document.getElementById("stage4-feedback");
+    const userAnswer = stage4Input ? stage4Input.value.trim().toLowerCase() : "";
+    const targetSentence = stage2Sentences[stage4CurrentIndex] ? stage2Sentences[stage4CurrentIndex].trim().toLowerCase() : "";
+
+    if (userAnswer === targetSentence) {
+        correctAnswers++;
+        if (feedbackEl) feedbackEl.innerText = "Correct!";
+        stage4CurrentIndex++;
+        addNewLineAndProcess();
+    } else {
+        if (feedbackEl) feedbackEl.innerText = "Incorrect, try again.";
+    }
+}
+
+// Stage 4 initialization function
+function stage4(){
+    const checkBtnStage4 = document.getElementById("stage4-check-btn");
+    const inputElStage4 = document.getElementById("stage4-sentence-input");
+
+    if (checkBtnStage4) {
+        checkBtnStage4.addEventListener("click", validateStage4);
+    }
+
+    if (inputElStage4) {
+        inputElStage4.addEventListener("keypress", (e) => {
+            if (e.key === "Enter") {
+                validateStage4();
+            }
+        });
+    }
+}
+
+// Function to switch interface from Stage 4 to Stage 5
+function switchToStage5() {
+    //   Get containers for Stage 4 and Stage 5
+    const stage4Box = document.getElementById("term-display-box-stage4");
+    const stage5Box = document.getElementById("term-display-box-stage5");
+
+    //   Hide Stage 4 and display Stage 5
+    if (stage4Box) {
+        stage4Box.style.display = "none";
+    }
+
+    if (stage5Box) {
+        stage5Box.style.display = "block";
+        //   Start Stage 5 logic
+        startStage5();
+    }
+}
+
+//   Main function to start Stage 5 and fill choice buttons
+function startStage5() {
+    //   Get target term name and update title element
+    const termTitleElem = document.getElementById("stage5-term-title");
+    if (termTitleElem) {
+        termTitleElem.innerText = (typeof term_name !== "undefined") ? term_name : "Term Name";
+    }
+
+    //   Get correct sentence dynamically using description function
+    const correctSentence = getRandomSentenceFromDesc();
+
+    //   Get 3 random distractor sentences from global pool
+    const distractors = getRandomDistractors(correctSentence);
+
+    //   Combine correct sentence with 3 distractors
+    const allChoices = [correctSentence, ...distractors];
+
+    //   Shuffle choices array randomly
+    currentStage5Choices = allChoices.sort(() => 0.5 - Math.random());
+
+    //   Store index of correct answer after shuffle
+    correctStage5Index = currentStage5Choices.indexOf(correctSentence);
+
+    //   Populate choices into HTML elements (stage5-choice-0 to 3)
+    currentStage5Choices.forEach((choiceText, index) => {
+        const choiceElem = document.getElementById(`stage5-choice-${index}`);
+        if (choiceElem) {
+            choiceElem.innerText = choiceText;
+        }
+    });
+
+    //   Clear feedback message area
+    const feedbackElem = document.getElementById("stage5-feedback");
+    if (feedbackElem) {
+        feedbackElem.innerText = "";
+    }
+}
+
+//   Check selected answer in Stage 5, update metrics, and handle transition
+function checkStage5Answer(selectedIndex) {
+    //   Always increment total attempts count
+    totalAttempts++;
+
+    const feedbackElem = document.getElementById("stage5-feedback");
+
+    //   Validate selected index against global correctStage5Index
+    if (selectedIndex === correctStage5Index) {
+        //   Increment correct answers count for right choice
+        correctAnswers++;
+
+        if (feedbackElem) {
+            feedbackElem.style.color = "#ffffff";
+            feedbackElem.innerText = "correct answer";
+        }
+
+        //Short delay before moving to Stage 6
+        setTimeout(() => {
+            switchToStage6();
+        }, 1200);
+
+    } else {
+        // Show feedback for wrong choice
+        if (feedbackElem) {
+            feedbackElem.style.color = "#ffffff";
+            feedbackElem.innerText = "try again";
+        }
+    }
+}
+
+// Function to switch interface from Stage 5 to Stage 6
+function switchToStage6() {
+    //   Get containers for Stage 5 and Stage 6
+    const stage5Box = document.getElementById("term-display-box-stage5");
+    const stage6Box = document.getElementById("term-display-box-stage6");
+
+    //   Hide Stage 5 container
+    if (stage5Box) {
+        stage5Box.style.display = "none";
+    }
+
+    //   Show Stage 6 container and reset sentence index
+    if (stage6Box) {
+        stage6Box.style.display = "block";
+        currentStage6SentenceIndex = 0;
+        
+        //   Start Stage 6 logic
+        startStage6();
+    }
+}
+
+// Load and display current sentence for Stage 6
+function startStage6() {
+    // Update term title in Stage 6 header
+    const termTitleElem = document.getElementById("stage6-term-title");
+    if (termTitleElem) {
+        termTitleElem.innerText = (typeof term_name !== "undefined") ? term_name : "Term Title";
+    }
+
+    //  Check if sentences array exists and has valid items
+    if (globalTermSentences && globalTermSentences.length > 0) {
+        // Get original raw sentence by index
+        const currentSentence = globalTermSentences[currentStage6SentenceIndex];
+
+        // Speak full sentence using SpeechSynthesis
+        speakText(currentSentence);
+
+        // Find longest word and replace with blank line
+        currentMissingWord = getLongestWord(currentSentence);
+        const sentenceWithBlank = currentSentence.replace(currentMissingWord, "________");
+
+        // Render formatted sentence in DOM
+        const sentenceElem = document.getElementById("stage6-sentence-text");
+        if (sentenceElem) {
+            sentenceElem.innerText = sentenceWithBlank;
+        }
+
+        // Update progress indicator
+        const progressElem = document.getElementById("stage6-progress-text");
+        if (progressElem) {
+            progressElem.innerText = `Sentence ${currentStage6SentenceIndex + 1} of ${globalTermSentences.length}`;
+        }
+    }
+
+    // Reset input field and focus on it
+    const inputElem = document.getElementById("stage6-user-input");
+    if (inputElem) {
+        inputElem.value = "";
+        inputElem.focus();
+
+        // Allow user to press Enter key to submit answer
+        inputElem.onkeyup = function(event) {
+            if (event.key === "Enter") {
+                checkStage6Answer();
+            }
+        };
+    }
+
+    // Clear feedback message
+    const feedbackElem = document.getElementById("stage6-feedback");
+    if (feedbackElem) {
+        feedbackElem.innerText = "";
+    }
+}
+
+// Validate typed input, update metrics, and advance to next sentence or end test
+function checkStage6Answer() {
+    const inputElem = document.getElementById("stage6-user-input");
+    const feedbackElem = document.getElementById("stage6-feedback");
+
+    if (!inputElem) return;
+
+    //   Clean user input and target word for comparison
+    const userWord = inputElem.value.trim().toLowerCase();
+    const targetWord = currentMissingWord.toLowerCase();
+
+    // Increment total attempts metric
+    totalAttempts++;
+
+    //Check if typed word matches missing word
+    if (userWord === targetWord) {
+        //   Increment correct answers count
+        correctAnswers++;
+
+        if (feedbackElem) {
+            feedbackElem.style.color = "#28a745";
+            feedbackElem.innerText = "Correct answer!";
+        }
+
+        //   Move to next sentence or complete assessment
+        currentStage6SentenceIndex++;
+
+        setTimeout(() => {
+            if (currentStage6SentenceIndex < globalTermSentences.length) {
+                startStage6();
+            } else {
+                //   Execute final score calculation and display performance card
+                completeFinalAssessment();
+            }
+        }, 1200);
+
+    } else {
+        //   Show feedback for wrong input
+        if (feedbackElem) {
+            feedbackElem.style.color = "#dc3545";
+            feedbackElem.innerText = `Incorrect! Try again. (Hint: Starts with '${currentMissingWord.charAt(0)}')`;
+        }
+    }
+}
+
+//   Start timer and change color if time exceeds target
+function startTimer() {
+    let totalSeconds = 0; 
+    const timerDisplay = document.getElementById("test-timer");
+
+    if (!timerDisplay) return;
+
+    timerInterval = setInterval(() => {
+        totalSeconds++;
+        test_duration = totalSeconds;
+
+        //   Change timer color to red when late
+        if (totalSeconds > you_are_late) {
+            timerDisplay.style.color = "#4a5568"; 
+            timerDisplay.style.fontWeight = "bold"; 
+        } else {
+            //   Keep normal text color before limit
+            timerDisplay.style.color = ""; 
+        }
+
+        const hours = Math.floor(totalSeconds / 3600);
+        const minutes = Math.floor((totalSeconds % 3600) / 60);
+        const seconds = totalSeconds % 60;
+
+        const formattedHours = String(hours).padStart(2, '0');
+        const formattedMinutes = String(minutes).padStart(2, '0');
+        const formattedSeconds = String(seconds).padStart(2, '0');
+
+        timerDisplay.innerText = `${formattedHours}:${formattedMinutes}:${formattedSeconds}`;
+    }, 1000);
+}
+
+//Stop timer and set final values on card export
+function stopTimerAndGetTime() {
+    if (timerInterval) {
+        clearInterval(timerInterval);
+    }
+    const currentTimerDisplay = document.getElementById("test-timer");
+    return currentTimerDisplay ? currentTimerDisplay.innerText : "00:00:00";
+}
+
+// Function to handle global text-to-speech button for Stage 1
+function initSpeechSynthesis07() {
+    const speakBtn = document.getElementById('speak-btn-07');
+    const overviewText = document.getElementById('card-term-desc');
+
+    if (speakBtn && overviewText && 'speechSynthesis' in window) {
+        let utterance = new SpeechSynthesisUtterance();
+        utterance.lang = 'en-US';
+
+        speakBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+
+            if (window.speechSynthesis.speaking) {
+                window.speechSynthesis.cancel();
+                speakBtn.innerText = ' Stage 1: 🔊 Listen ';
+            } else {
+                utterance.text = overviewText.innerText;
+                utterance.rate = 0.7;
+
+                utterance.onend = () => { 
+                    speakBtn.innerText = ' Stage 1: 🔊 Listen '; 
+                    switchToStage2();
+                };
+
+                utterance.onerror = () => { 
+                    speakBtn.innerText = ' Stage 1: 🔊 Listen '; 
+                };
+
+                window.speechSynthesis.speak(utterance);
+                speakBtn.innerText = ' Stage 1: ⏹️ Stop ';
+            }
+        });
+    }
+}
+
+//Load active term data and populate UI elements
+function load_data() {
+    const currentDesc = sessionStorage.getItem("activeTermDesc");
+
+    // Handle description text if available
+    if (currentDesc) {
+        //   Save raw description globally
+        globalTermDesc = currentDesc;
+
+        const descContainer = document.getElementById("card-term-desc");
+        if (descContainer) {
+            descContainer.innerHTML = currentDesc;
+
+            get_statistics(currentDesc);
+
+            const spans = descContainer.querySelectorAll("span");
+            
+            //   Extract text from each span into global sentences array
+            globalTermSentences = Array.from(spans).map(span => span.innerText.trim());
+
+            spans.forEach(span => {
+                span.style.display = "block";
+                span.style.marginBottom = "6px";
+            });
+        }
+    }
+
+    // Execute cleaning logic and populate card title
+    get_term();
+}
+
+//   Function to analyze text complexity using ARI
+function analyzeTextComplexity(plainText, wordCount, letterCount, sentenceCount) {
+    //   Handle empty input
+    if (!plainText || wordCount === 0) {
+        return {
+            score: 0,
+            level: "General",
+            tip: "Easy to read, great for a quick review."
+        };
+    }
+
+    //   Calculate ARI (Automated Readability Index) score
+    const safeSentences = sentenceCount || 1;
+    const ariScore = (4.71 * (letterCount / wordCount)) + (0.5 * (wordCount / safeSentences)) - 21.43;
+    const roundedScore = Math.max(0, parseFloat(ariScore.toFixed(2)));
+
+    //   Map score to 4-level classification and study tip
+    let level = "General";
+    let tip = "Easy to read, great for a quick review.";
+
+    if (roundedScore > 14.0) {
+        level = "Very Advanced";
+        tip = "Complex academic text, read it slowly and carefully.";
+    } else if (roundedScore >= 10.0) {
+        level = "Advanced";
+        tip = "Advanced technical content, focus on the key terms.";
+    } else if (roundedScore >= 6.0) {
+        level = "Intermediate";
+        tip = "Clear explanation, take your time to understand the details.";
+    }
+
+    //   Return analysis result object
+    return {
+        score: roundedScore,
+        level: level,
+        tip: tip
+    };
+}
+
+//Main statistics calculation and display function
+function get_statistics(text) {
+    const statistics = document.getElementById("statistics");
+    const advisoryNote = document.getElementById("advisory-note"); //   Optional element for tip display
+
+    //   Extract pure text from HTML content
+    const tempDiv = document.createElement("div");
+    tempDiv.innerHTML = text || "";
+    const plainText = (tempDiv.textContent || tempDiv.innerText || "").trim();
+
+    //get length of text, letters and special charaters
+    plain_text_length = plainText.length;
+    you_are_late = plain_text_length * baseSecondsPerChar;
+
+    //   Calculate basic metrics
+    const wordCount = plainText ? plainText.split(/\s+/).length : 0;
+    const letterCount = plainText.replace(/\s+/g, "").length;
+    const readTime = (wordCount / 150).toFixed(2);
+
+    //   Calculate sentences count using punctuation split
+    const sentenceCount = plainText ? plainText.split(/[.!?\u061F\u06D4]+/).filter(Boolean).length : 0;
+
+    //   Call complexity analysis function
+    const complexity = analyzeTextComplexity(plainText, wordCount, letterCount, sentenceCount);
+
+    //   Assign global variables if needed
+    word_count = wordCount;
+    letters_count = letterCount;
+    sentence_count = sentenceCount;
+    read_time = readTime;
+    complexity_score = complexity.score;
+    complexity_level = complexity.level;
+    complexity_tip = complexity.tip;
+    // Render statistics as individual span elements for flexible layout
+    if (statistics) {
+        statistics.innerHTML = `
+            <span class="stat-item">Complexity: <strong>${complexity.level}</strong></span>
+            <span class="stat-item">Words: <strong>${wordCount}</strong></span>
+            <span class="stat-item">Letters: <strong>${letterCount}</strong></span>
+            <span class="stat-item">Sentences: <strong>${sentenceCount}</strong></span>
+            <span class="stat-item">Read Time: <strong>${readTime} min</strong></span>
+        `;
+    }
+
+    //   Display English study advisory tip if container exists
+    if (advisoryNote) {
+        advisoryNote.textContent = complexity.tip;
+    }
+}
+
+function analyzeTextComplexity(htmlContent) {
+    //   Extract pure text from HTML string
+    const tempDiv = document.createElement("div");
+    tempDiv.innerHTML = htmlContent || "";
+    const plainText = (tempDiv.textContent || tempDiv.innerText || "").trim();
+
+    //   Handle empty input edge case
+    if (!plainText) {
+        return {
+            score: 0,
+            level: "General",
+            tip: "Easy to read, great for a quick review."
+        };
+    }
+
+    //   Calculate words, letters, and sentences count
+    const wordCount = plainText.split(/\s+/).length;
+    const letterCount = plainText.replace(/\s+/g, "").length;
+    const sentenceCount = plainText.split(/[.!?\u061F\u06D4]+/).filter(Boolean).length || 1;
+
+    //   Calculate ARI (Automated Readability Index) score
+    const ariScore = (4.71 * (letterCount / wordCount)) + (0.5 * (wordCount / sentenceCount)) - 21.43;
+    const roundedScore = Math.max(0, parseFloat(ariScore.toFixed(2)));
+
+    //   Map score to 4-level classification and study tip
+    let level = "General";
+    let tip = "Easy to read, great for a quick review.";
+
+    if (roundedScore > 14.0) {
+        level = "Very Advanced";
+        tip = "Complex academic text, read it slowly and carefully.";
+    } else if (roundedScore >= 10.0) {
+        level = "Advanced";
+        tip = "Advanced technical content, focus on the key terms.";
+    } else if (roundedScore >= 6.0) {
+        level = "Intermediate";
+        tip = "Clear explanation, take your time to understand the details.";
+    }
+
+    //   Return analysis result object
+    return {
+        score: roundedScore,
+        level: level,
+        tip: tip
+    };
+}
+
+// Get and clean term title from HTML tags and parentheses
+function get_term() {
+    // Get raw term title from session storage
+    const rawTerm = sessionStorage.getItem("activeTermTitle") || "";
+    const term_title = document.getElementById("card-term-title");
+    term_title.innerHTML = rawTerm;
+    
+    // Parse HTML structure first
+    const tempDiv = document.createElement("div");
+    tempDiv.innerHTML = rawTerm;
+    
+    // Remove all child nodes like span or small
+    const elementsToRemove = tempDiv.querySelectorAll("span, small, em");
+    elementsToRemove.forEach(el => el.remove());
+    
+    // Get text content and clean parentheses content using Regex
+    let cleanText = tempDiv.textContent || tempDiv.innerText || "";
+    
+    // Remove everything inside brackets () and clean spaces
+    term_name = cleanText.replace(/\([^)]*\)/g, "").trim() || "++";
+}
+
+//Draw card on canvas matching HTML structure exactly
+function downloadAchievementCard() {
+    console.log("DOWNLOAD BUTTON CLICKED");
+
+    // Get dynamic data from HTML elements
+    const nameElem = document.getElementById("card-user-name");
+    const scoreElem = document.getElementById("card-total-score");
+    const timeElem = document.getElementById("card-total-time");
+    const termElem = document.querySelector("#stage-final-container span:nth-of-type(2)") || { innerText: "2G" };
+
+    const userName = nameElem ? nameElem.innerText : "User Name";
+    //const userScore = scoreElem ? scoreElem.innerText : "0%";
+    const userTime = timeElem ? timeElem.innerText : "00:00:00";
+    const termName = termElem.innerText || "2G";
+
+    // Scale factor for high resolution canvas (360px -> 720px)
+    const scale = 2;
+    const width = 360 * scale;
+    const height = 360 * scale;
+
+    const canvas = document.createElement("canvas");
+    canvas.width = width;
+    canvas.height = height;
+    const ctx = canvas.getContext("2d");
+
+    //   Clip base circle
+    ctx.beginPath();
+    ctx.arc(width / 2, height / 2, (width / 2) - 2, 0, Math.PI * 2);
+    ctx.closePath();
+    ctx.clip();
+
+    //   Load Base64 background image
+    const bgImg = new Image();
+    bgImg.src = window.CARD_BACKGROUND_BASE64 || CARD_BACKGROUND_BASE64;
+
+    bgImg.onload = () => {
+        // 1. Draw background image
+        ctx.drawImage(bgImg, 0, 0, width, height);
+
+        // 2. Outer dashed border (border: 1px dashed #ffd700)
+        ctx.strokeStyle = "#ffd700";
+        ctx.lineWidth = 1 * scale;
+        ctx.setLineDash([4 * scale, 4 * scale]);
+        ctx.beginPath();
+        ctx.arc(180 * scale, 180 * scale, 179 * scale, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.setLineDash([]);
+
+        // 3. Inner SVG Rings
+        ctx.strokeStyle = "rgba(255, 215, 0, 0.4)";
+        ctx.lineWidth = 0.8 * scale;
+        ctx.beginPath();
+        ctx.arc(180 * scale, 180 * scale, 161 * scale, 0, Math.PI * 2);
+        ctx.stroke();
+
+        ctx.strokeStyle = "rgba(255, 215, 0, 0.6)";
+        ctx.setLineDash([3 * scale, 3 * scale]);
+        ctx.beginPath();
+        ctx.arc(180 * scale, 180 * scale, 155 * scale, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.setLineDash([]);
+
+        // 4. SVG Ring Text
+        const ringText = "¥ aiFlash CREATED BY YASIR FAUR 2026 € INVEST TIME. BUILD SKILLS. CREATE VALUE ¥ VALUE ≈ ( TIME ) × ( LEARNING^2) × ( PRACTICE^3 )";
+        drawSvgStyleCurvedText(ctx, ringText, 180 * scale, 180 * scale, 168 * scale);
+
+        // Get current date and time dynamically
+        const now = new Date();
+        const dateStr = now.toISOString().split('T')[0];
+        const hours = String(now.getHours()).padStart(2, '0');
+        const minutes = String(now.getMinutes()).padStart(2, '0');
+        const currentDateTime = `${dateStr} | ${hours}:${minutes}`;
+
+        // 5. Subtitle Badge: aiFlash
+        ctx.save();
+        ctx.font = `bold ${24 * scale}px sans-serif`;
+        ctx.letterSpacing = `${4 * scale}px`;
+        ctx.textAlign = "center";
+        ctx.strokeStyle = "#000000";
+        ctx.lineWidth = 2 * scale;
+        ctx.lineJoin = "round";
+        ctx.strokeText("aiFlash", 180 * scale, 82 * scale);
+        ctx.fillStyle = "#ffe600";
+        ctx.fillText("aiFlash", 180 * scale, 82 * scale);
+
+        // 6. Date & Time
+        ctx.font = `${16 * scale}px sans-serif`;
+        ctx.letterSpacing = `${1.5 * scale}px`;
+        ctx.strokeStyle = "#000000";
+        ctx.lineWidth = 2 * scale;
+        ctx.strokeText(currentDateTime, 180 * scale, 108 * scale);
+        ctx.fillStyle = "rgba(255, 215, 0, 0.85)";
+        ctx.fillText(currentDateTime, 180 * scale, 108 * scale);
+
+        // 7. User Name
+        ctx.font = `bold ${24 * scale}px sans-serif`;
+        ctx.letterSpacing = `${3 * scale}px`;
+        ctx.strokeStyle = "#000000";
+        ctx.lineWidth = 2 * scale;
+        ctx.strokeText(userName, 180 * scale, 142 * scale);
+        ctx.fillStyle = "#fff4b8";
+        ctx.fillText(userName, 180 * scale, 142 * scale);
+
+        // 8. Card Title: has successfully completed
+        ctx.font = `800 ${16 * scale}px sans-serif`;
+        ctx.letterSpacing = `${2 * scale}px`;
+        ctx.strokeStyle = "#000000";
+        ctx.lineWidth = 2 * scale;
+        ctx.strokeText("has successfully completed", 180 * scale, 172 * scale);
+        ctx.fillStyle = "#ffd700";
+        ctx.fillText("has successfully completed", 180 * scale, 172 * scale);
+
+        // 9. Term Name
+        ctx.font = `bold ${24 * scale}px sans-serif`;
+        ctx.letterSpacing = `${4 * scale}px`;
+        ctx.strokeStyle = "#000000";
+        ctx.lineWidth = 2 * scale;
+        //Draw stroke and fill using clean term_name variable
+        ctx.strokeText(term_name, 180 * scale, 204 * scale);
+        ctx.fillStyle = "#ffe600";
+        ctx.fillText(term_name, 180 * scale, 204 * scale);
+
+        // 10. Label: Achievement Card
+        ctx.font = `800 ${16 * scale}px sans-serif`;
+        ctx.letterSpacing = `${2 * scale}px`;
+        ctx.strokeStyle = "#000000";
+        ctx.lineWidth = 2 * scale;
+        ctx.strokeText("Achievement Card", 180 * scale, 230 * scale);
+        ctx.fillStyle = "#ffd700";
+        ctx.fillText("Achievement Card", 180 * scale, 230 * scale);
+        ctx.restore();
+
+        // 11. Metrics Box
+        const boxW = 200 * scale;
+        const boxH = 46 * scale;
+        const boxX = (width - boxW) / 2;
+        const boxY = 246 * scale;
+        const radius = 10 * scale;
+
+        ctx.fillStyle = "rgba(20, 37, 76, 0.8)";
+        ctx.beginPath();
+        ctx.roundRect(boxX, boxY, boxW, boxH, radius);
+        ctx.fill();
+
+        // Dashed border for box
+        ctx.strokeStyle = "#ffd700";
+        ctx.lineWidth = 1 * scale;
+        ctx.setLineDash([3 * scale, 3 * scale]);
+
+        ctx.beginPath();
+        ctx.moveTo(boxX, boxY + radius);
+        ctx.arcTo(boxX, boxY, boxX + radius, boxY, radius);
+        ctx.lineTo(boxX + boxW - radius, boxY);
+        ctx.arcTo(boxX + boxW, boxY, boxX + boxW, boxY + radius, radius);
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.moveTo(boxX, boxY + boxH - radius);
+        ctx.arcTo(boxX, boxY + boxH, boxX + radius, boxY + boxH, radius);
+        ctx.lineTo(boxX + boxW - radius, boxY + boxH);
+        ctx.arcTo(boxX + boxW, boxY + boxH, boxX + boxW, boxY + boxH - radius, radius);
+        ctx.stroke();
+
+        ctx.setLineDash([]);
+
+        // Divider
+        ctx.strokeStyle = "rgba(255, 215, 0, 0.4)";
+        ctx.beginPath();
+        ctx.moveTo(180 * scale, boxY + (6 * scale));
+        ctx.lineTo(180 * scale, boxY + boxH - (6 * scale));
+        ctx.stroke();
+
+        // Accuracy Data
+        ctx.save();
+        ctx.textAlign = "center";
+        ctx.fillStyle = "rgba(255, 215, 0, 0.85)";
+        ctx.font = `${9 * scale}px sans-serif`;
+        ctx.fillText("GRADE", 135 * scale, boxY + (16 * scale));
+        ctx.fillStyle = "#ffd700";
+        ctx.font = `bold ${17 * scale}px sans-serif`;
+
+        
+        final_result = result.finalGrade;
+        ctx.fillText(`${final_result}%`, 135 * scale, boxY + (36 * scale));
+
+        // Invested Time Data
+        ctx.fillStyle = "rgba(255, 215, 0, 0.85)";
+        ctx.font = `${9 * scale}px sans-serif`;
+        ctx.fillText("INVESTED TIME", 225 * scale, boxY + (16 * scale));
+        ctx.fillStyle = "#ffd700";
+        ctx.font = `bold ${17 * scale}px sans-serif`;
+        ctx.fillText(userTime, 225 * scale, boxY + (36 * scale));
+
+        // 12. Get ID element directly using getElementById
+        const idText = card_id;
+
+        ctx.font = `${12 * scale}px sans-serif`;
+        ctx.strokeStyle = "#000000";
+        ctx.lineWidth = 2 * scale;
+        ctx.strokeText(idText, 180 * scale, 314 * scale);
+        ctx.fillStyle = "rgba(255, 215, 0, 0.8)";
+        ctx.fillText(idText, 180 * scale, 314 * scale);
+        ctx.restore(); 
+
+        //Save final image
+        const link = document.createElement("a");
+        link.download = "Achievement_Card.png";
+        link.href = canvas.toDataURL("image/png");
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+
+        sendCardToEmail(
+            currentDateTime,
+            userName,
+            userEmail,
+            term_name,
+            score,
+            userTime,
+            idText, 
+            word_count,
+            letters_count,
+            sentence_count,
+            read_time,
+            complexity_score,
+            complexity_level,
+            complexity_tip, 
+            result.timeScore, 
+            result.finalGrade, 
+            result.expectedTimeSeconds,
+            notes);
+
+
+                  
+    };
+
+    bgImg.onerror = () => {
+        alert("Base64 string inside CARD_BACKGROUND_BASE64 is missing or invalid!");
+    };
+}
+
+
+
+// Helper to render SVG ring text accurately on canvas with black shadow
+function drawSvgStyleCurvedText(ctx, text, centerX, centerY, radius) {
+    ctx.save();
+    
+    //   Set font and alignment
+    ctx.font = "bold 16.4px sans-serif";
+    ctx.fillStyle = "rgba(255, 215, 0, 0.95)";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+
+    //   Add black shadow for text depth
+    ctx.shadowColor = "#000000";
+    ctx.shadowBlur = 4;
+    ctx.shadowOffsetX = 0;
+    ctx.shadowOffsetY = 0;
+
+    //   Add black outline for crisp readability
+    ctx.strokeStyle = "#000000";
+    ctx.lineWidth = 1.2;
+
+    const totalAngle = Math.PI * 2;
+    const step = totalAngle / text.length;
+
+    for (let i = 0; i < text.length; i++) {
+        const char = text[i];
+        const angle = (i * step) - (Math.PI / 2);
+
+        ctx.save();
+        ctx.translate(centerX, centerY);
+        ctx.rotate(angle);
+        ctx.translate(0, -radius);
+
+        //   Draw outline first then fill golden char
+        ctx.strokeText(char, 0, 0);
+        ctx.fillText(char, 0, 0);
+
+        ctx.restore();
+    }
+    ctx.restore();
+}
+
+
+// Calculate final score percentage and update performance card
+function calculateFinalScore() {
+    if (totalAttempts > 0) {
+        finalScorePercentage = Math.round((correctAnswers / totalAttempts) * 100);
+        score = finalScorePercentage;
+    } else {
+        finalScorePercentage = 0;
+    }
+
+    result = calculateFinalGrade(finalScorePercentage,test_duration, plain_text_length, complexity_level);
+
+    //   Get score safely and convert to integer
+    //let rawScore = (typeof score !== "undefined" && score !== null) ? parseInt(score, 10) : 0;
+    
+    //   Format score to always have 3 digits (e.g. 99 -> 099, 100 -> 100)
+    let formattedScore = result.finalGrade.toString().padStart(3, '0');
+    let date_time = new Date();
+    
+    // Get Year, Month, and Day (YYYYMMDD)
+    let dateStr = date_time.getFullYear().toString() + 
+                (date_time.getMonth() + 1).toString().padStart(2, '0') + 
+                date_time.getDate().toString().padStart(2, '0');
+
+    //   Get Time with Milliseconds (HHMMSSmmm)
+    let timeStr = date_time.toTimeString().substring(0, 8).replace(/:/g, '') + 
+                date_time.getMilliseconds().toString().padStart(3, '0');
+
+    //   Generate unique ID string with 3-digit score
+    let generatedId = `ID:${dateStr}${timeStr}${formattedScore}`;
+
+    //   Set ID text directly to DOM element
+    const idElem = document.getElementById("card-id-text");
+    if (idElem) {
+        idElem.innerText = generatedId;
+        card_id = generatedId;
+    }
+
+    const scoreElement = document.getElementById("card-total-score");
+    if (scoreElement) {
+        scoreElement.innerText = `${result.finalGrade}%`;
+    }
+}
+
+//   Send complete achievement card details to admin email using EmailJS
+async function sendCardToEmail(
+    currentDateTime, 
+    userName, 
+    userEmail, 
+    term_name, 
+    userScore, 
+    userTime, 
+    idText,  
+    word_count,
+    letters_count, 
+    sentence_count, 
+    read_time,
+    complexity_score,
+    complexity_level, 
+    complexity_tip, 
+    time_score, 
+    final_grade,
+    expected_time_seconds,
+    notes) {
+
+    //   Map all parameters to EmailJS template keys
+    const templateParams = {
+        id_text: idText,
+        user_name: userName,
+        user_email: userEmail,
+        term_name: term_name,
+        user_score: userScore,
+        user_time: userTime,
+        current_date_time: currentDateTime,
+        word_count: word_count,
+        letters_count: letters_count,
+        sentence_count: sentence_count,
+        read_time: read_time,
+        complexity_score: complexity_score,
+        complexity_level: complexity_level,
+        complexity_tip: complexity_tip,
+        time_score: time_score,
+        final_grade: final_grade,
+        expected_time_seconds: expected_time_seconds,
+        notes: notes || 'None'
+    };
+
+    try {
+        //   Send email via EmailJS (Replace SERVICE_ID and TEMPLATE_ID with your own)
+        const response = await emailjs.send('service_54og1jv', 'template_d8g6s6r', templateParams);
+        
+        //   Check response status
+        if (response.status === 200) {
+            console.log("Card data email sent successfully!");
+        } else {
+            console.error("Failed to send email, status:", response.status);
+        }
+    } catch (error) {
+        console.error("Network error sending email:", error);
+    }
+}
+
+//   Calculate final grade based on personal baseline (1.875 sec/char)
+function calculateFinalGrade(grade, actualTimeSeconds, plainTextLength, complexityLevel) {
+    
+  
+
+    //   Adjust allowed time based on complexity ARI level
+    let complexityFactor = 1.0;
+    if (complexityLevel === "Very Advanced") {
+        complexityFactor = 1.25; //   Add 25% time for complex texts
+    } else if (complexityLevel === "Advanced") {
+        complexityFactor = 1.15; //   Add 15% time for advanced texts
+    } else if (complexityLevel === "Intermediate") {
+        complexityFactor = 1.05; //   Add 5% time for intermediate texts
+    }
+
+    //   Calculate expected time in seconds for current text
+    const expectedTimeSeconds = plainTextLength * baseSecondsPerChar * complexityFactor;
+
+    //   Calculate time score and cap strictly at 100%
+    const rawTimeScore = (expectedTimeSeconds / actualTimeSeconds) * 100;
+    const timeScore = Math.min(100, Math.round(rawTimeScore));    
+
+    //   Calculate dual-metric final grade average
+    const finalGrade = Math.min(100, Math.round((grade + timeScore) / 2));
+
+    return {
+        timeScore: timeScore,
+        finalGrade: finalGrade, // test score WTHE time score
+        expectedTimeSeconds: Math.round(expectedTimeSeconds)
+    };
+}
+
+//   Function to render Facebook post with full description
+function face_post() {
+    //   Get raw data from session storage
+    const rawDescription = sessionStorage.getItem("activeTermDesc");
+    const rawTitle = sessionStorage.getItem("activeTermTitle");
+
+    //   Process text using comment-aware cleaner
+    const cleanDescription = cleanHtmlTags(rawDescription);
+    const cleanTitle = cleanHtmlTags(rawTitle);
+
+    //   Get DOM elements
+    const fbPostBox = document.getElementById("fb_post");
+    const fbPostText = document.getElementById("fb_post_text");
+
+    if (fbPostText) {
+        //   Select a random header from the array
+        const randomHeader = post_header[Math.floor(Math.random() * post_header.length)];
+        const reandom_footer = post_footer[Math.floor(Math.random() * post_footer.length)];
+        const reandom_hashtags = post_hashtags[Math.floor(Math.random() * post_hashtags.length)];
+        const reandom_call_to_action = post_call_to_action[Math.floor(Math.random() * post_call_to_action.length)];
+
+        let name = getUserHashtag(userName);
+        //   Build cohesive post content (Title -> Intro -> Description -> Hashtags)
+        const postContent = `🌐 ${cleanTitle || 'Networking Term'}\n\n` +
+                            `${randomHeader}\n\n` +
+                            `${cleanDescription || ''}\n\n` +
+                            `${reandom_footer}\n\n` +
+                            `${reandom_call_to_action}\n\n` +
+                            `${name} ${reandom_hashtags}`.trim();
+
+        //   Inject formatted text into DOM
+        fbPostText.innerText = postContent;
+    }
+
+    if (fbPostBox) {
+        //   Show Facebook post box
+        fbPostBox.style.display = "block";
+    }
+}
+
+//   Convert English user name into a valid clean hashtag
+function getUserHashtag(userName) {
+    if (!userName) return "";
+    
+    //   Keep only alphanumeric characters and remove spaces
+    const cleanName = userName.replace(/[^a-zA-Z0-9]/g, "");
+    
+    return cleanName ? `#${cleanName}` : "";
+}
+
+//   Function to regenerate post text with new random headers and footers
+function regenerate_post() {
+    //   Re-run post text builder
+    face_post();
+
+    //   Add quick button rotation feedback
+    const btn = document.getElementById("re-generate-post");
+    if (btn) {
+        btn.style.transform = "rotate(180deg)";
+        btn.style.transition = "transform 0.3s ease";
+        
+        setTimeout(() => {
+            btn.style.transform = "rotate(0deg)";
+        }, 300);
+    }
+}
+
+//   Function to copy Facebook post text to clipboard
+function copyFbPostText() {
+    //   Get post text container and copy button elements
+    const postTextElement = document.getElementById("fb_post_text");
+    const copyBtn = document.getElementById("copy-fb-btn");
+
+    if (!postTextElement) return;
+
+    //   Get text content from element
+    const textToCopy = postTextElement.innerText;
+
+    //   Use modern Clipboard API if supported
+    if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(textToCopy)
+            .then(() => showCopyFeedback(copyBtn))
+            .catch(() => fallbackCopyText(textToCopy, copyBtn));
+    } else {
+        //   Use fallback for older browsers or non-HTTPS
+        fallbackCopyText(textToCopy, copyBtn);
+    }
+}
+
+//   Helper function to show UI feedback after copy
+function showCopyFeedback(button) {
+    if (!button) return;
+    
+    //   Change button text temporarily
+    const originalText = button.innerHTML;
+    button.innerHTML = "Copied! ✅";
+    button.disabled = true;
+
+    //   Restore button text after 2 seconds
+    setTimeout(() => {
+        button.innerHTML = originalText;
+        button.disabled = false;
+    }, 2000);
+}
+
+
+//   Global navigation flag
+window.isInternalNav = false;
+
+//   Safely navigate home without triggering focus reload
+function navigateHome(event) {
+    if (event) event.preventDefault();
+    
+    //   Disable reload trigger
+    window.isInternalNav = true;
+    
+    //   Determine correct home path
+    const targetPath = window.location.pathname.includes('/terms/') ? '../index.html' : 'index.html';
+    
+    //   Redirect immediately
+    window.location.href = targetPath;
+}
+
+//   Updated focus enforcement function
+function enforcePageFocus() {
+    window.addEventListener("blur", () => {
+        if (!window.isInternalNav) {
+            window.location.reload();
+        }
+    });
+
+    document.addEventListener("visibilitychange", () => {
+        if (document.hidden && !window.isInternalNav) {
+            window.location.reload();
+        }
+    });
+}
+
+//   Helper function to extract text including HTML comments content
+function cleanHtmlTags(htmlString) {
+    if (!htmlString) return "";
+    
+    //   Remove comment markers to keep inner text
+    let uncommented = htmlString.replace(/<!--/g, "").replace(/-->/g, "");
+
+    //   Create temporary element to extract text
+    const tempDiv = document.createElement("div");
+    tempDiv.innerHTML = uncommented;
+    
+    //   Return cleaned text content
+    return tempDiv.textContent || tempDiv.innerText || "";
+}
+
+//Main DOM event setup for test start and user setup
+document.addEventListener("DOMContentLoaded", () => {
+
+    //Set current date and time in HTML preview on load
+    const timeElem = document.getElementById("card-date-time");
+    if (timeElem) {
+        const now = new Date();
+        const dateStr = now.toISOString().split('T')[0];
+        const timeStr = now.toTimeString().substring(0, 5);
+        timeElem.innerText = `${dateStr} | ${timeStr}`;
+    }
+
+    const startBtn = document.getElementById("start-test-btn");
+    const nameInput = document.getElementById("user-fullname");
+    const emailInput = document.getElementById("user-email");
+    const setupCard = document.getElementById("user-setup-card");
+    const mainArea = document.getElementById("main-test-area");
+
+    if (startBtn) {
+        startBtn.addEventListener("click", () => {
+            //Format name to Title Case (e.g. "Yasir Faur")
+            const rawName = nameInput ? nameInput.value.trim() : "";
+            //Keep only Latin letters and spaces (removes numbers, Arabic, and special characters)
+            const cleanName = rawName.replace(/[^a-zA-Z\s]/g, "");
+            //Format clean name to official Title Case
+            const nameVal = cleanName
+                .toLowerCase()
+                .split(/\s+/)
+                .filter(word => word.length > 0)
+                .map(word => word.charAt(0).toUpperCase() + word.slice(1))
+                .join(" ");
+
+            const emailVal = emailInput ? emailInput.value.trim() : "";
+
+            if (!nameVal || !emailVal) {
+                alert("Please fill in both your name and email address.");
+                return;
+            }
+
+            //   Validate email pattern format
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailPattern.test(emailVal)) {
+                alert("Please enter a valid email address.");
+                if (emailInput) {
+                    emailInput.focus();
+                }
+                return;
+            }
+
+            userName = nameVal;
+            userEmail = emailVal;
+
+            const certNameElement = document.getElementById("card-user-name");
+            if (certNameElement) {
+                certNameElement.innerText = userName;
+            }
+
+            if (setupCard) {
+                setupCard.style.display = "none";
+            }
+
+            if (mainArea) {
+                mainArea.style.display = "block";
+            }
+
+            load_data();
+            face_post();
+            initSpeechSynthesis07();
+            startTimer();
+            stage2();
+            stage3();
+            stage4();
+        });
+    }
+
+    //enforcePageFocus();
+});

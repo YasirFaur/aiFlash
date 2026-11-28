@@ -1,14 +1,14 @@
 let rate_of_speach = 0.7;
-// A2-B1: Find the longest word in text preserving hyphens for composite words
+//   Find the longest word in text preserving hyphens for composite words
 function getLongestWord(text) {
     if (!text) return '';
 
-    // A2-B1: Split text into individual words by spaces
+    //   Split text into individual words by spaces
     const words = text.split(/\s+/);
     let longest = '';
 
     words.forEach(rawWord => {
-        // A2-B1: Trim outer punctuation marks only, keeping hyphens inside words
+        //   Trim outer punctuation marks only, keeping hyphens inside words
         const cleanWord = rawWord.replace(/^[^a-zA-Z0-9]+|[^a-zA-Z0-9]+$/g, '');
         
         if (cleanWord.length > longest.length) {

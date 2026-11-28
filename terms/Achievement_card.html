@@ -8,32 +8,32 @@
     <link rel="stylesheet" href="../style.css">
     <script src="../cardBg.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
-    <!-- A2-B1: Load EmailJS SDK -->
+    <!--   Load EmailJS SDK -->
     <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
     <script type="text/javascript">
     (function(){
-        // A2-B1: Init EmailJS with Public Key
+        //  Init EmailJS with Public Key
         emailjs.init("Dx-ubHqSJ2wxJbFgW");
     })();
     </script>
 </head>
 <body>
 
-    <!-- A2-B1: Use JS navigation to ensure flag is set before blur -->
+    <!--   Use JS navigation to ensure flag is set before blur -->
     <header>
         <a href="javascript:void(0);" class="header-link" onclick="navigateHome(event)">
-            <h1>ciscoFlash</h1>
-            <p class="tagline">Cisco Terms Simplified in a Flash.</p>
+            <h1>aiFlash</h1>
+            <p class="tagline">Edge AI Concepts Simplified in a Flash</p>
         </a>
     </header>
 
     <!-- Step 0: User Information Setup Card -->
     <div id="user-setup-card" class="get-user-info">
-        <h2 style="color: #ffffff; margin-bottom: 15px;">Welcome to the Assessment</h2>
+        <h2 style="color: #00F0FF; margin-bottom: 15px;">Welcome to the Assessment</h2>
         <p style="color: #ccc; font-size: 14px; margin-bottom: 20px;">Please enter your details to unlock the test and issue your Achievement Card.</p>
         
         <div style="margin-bottom: 15px; text-align: left;">
-            <label style="color: #fff; font-size: 12px; display: block; margin-bottom: 5px;">Full Name (For Achievement Card):</label>
+            <label style="color: #00F0FF; font-size: 12px; display: block; margin-bottom: 5px;">Full Name (For Achievement Card):</label>
             <input 
                 type="text" 
                 id="user-fullname" 
@@ -43,7 +43,7 @@
         </div>
 
         <div style="margin-bottom: 20px; text-align: left;">
-            <label style="color: #fff; font-size: 12px; display: block; margin-bottom: 5px;">Email Address:</label>
+            <label style="color: #00F0FF; font-size: 12px; display: block; margin-bottom: 5px;">Email Address:</label>
             <input type="email" id="user-email" placeholder="example@mail.com">
         </div>
 
@@ -59,12 +59,12 @@
         display: inline-block;
         font-family: monospace; 
         font-size: 20px; 
-        color: #ffffff; 
+        color: #00F0FF; 
         margin-bottom: 20px; 
         text-align: center; 
         font-weight: bold;
-        border-left: 1px solid #f6f6f3;
-        border-right: 1px solid #f6f6f3;
+        border-left: 1px solid #00F0FF;
+        border-right: 1px solid #00F0FF;
         border-radius: 10px;
         padding: 10px;">
             00:00:00
@@ -78,7 +78,7 @@
         border-bottom: 1px solid rgba(255, 255, 255, 0.4); 
         border-radius: 8px; 
         padding: 10px 16px; 
-        color: #ffffff; 
+        color:#00F0FF; 
         font-size: 13px; 
         text-align: center; 
         box-shadow: 0 0 12px rgba(255, 255, 255, 0.15); 
@@ -101,12 +101,12 @@
             <!-- Listen Button for Stage 1 -->
             <a href="#" id="speak-btn-07" class="btn-link"> Stage 1: 🔊 Listen </a>
 
-            <h2 id="card-term-title" style="color: #ffffff;">--</h2>
+            <h2 id="card-term-title" style="color: #00F0FF;">--</h2>
             <p id="card-term-desc" class="term-overview">--</p>
-            <!-- A2-B1: Standard horizontal line divider -->
+            <!--   Standard horizontal line divider -->
             <hr class="stats-divider">
 
-            <!-- A2-B1: Statistics container with small title -->
+            <!--   Statistics container with small title -->
             <div class="stats-container">
                 <span class="stats-title">Statistics:</span>
                 <p id="statistics">[ Words: 1024 ]   [ Letters: 10000 ]   [ Read Time: 6.83 min ]</p>
@@ -120,7 +120,7 @@
             <div class="div-stage2"> Stage 2: Focus                 
             </div>   
             <!-- Active Line Display -->
-            <p id="stage2-line-text" class="term-overview" style="color: #ffffff; min-height: 48px; margin-bottom: 15px;"></p>
+            <p id="stage2-line-text" class="term-overview" style="color:#00F0FF; min-height: 48px; margin-bottom: 15px;"></p>
 
             <!-- Word Test Input Form -->
             <div id="stage2-input-area" style="margin-top: 15px;">
@@ -174,11 +174,11 @@
 
         <!-- Stage 5 - Multiple Choice Container -->
         <div id="term-display-box-stage5" style="display: none;">
-            <!-- A2-B1: Target Term Display -->
+            <!--   Target Term Display -->
             <h3 id="stage5-term-title" class="stage-title">Term Name</h3>
             <p class="stage-instruction">Select the correct definition or related sentence:</p>
 
-            <!-- A2-B1: Multiple Choice Options Container -->
+            <!--   Multiple Choice Options Container -->
             <div id="stage5-choices-container" class="choices-wrapper">
                 <button id="choice_1" type="button" class="btn-link" data-index="0" onclick="checkStage5Answer(0)">
                     <span class="choice-num">1.</span> <span class="choice-text" id="stage5-choice-0">Choice 1</span>
@@ -194,7 +194,7 @@
                 </button>
             </div>
 
-            <!-- A2-B1: Feedback Message Display -->
+            <!--   Feedback Message Display -->
             <div id="stage5-feedback" class="feedback-message"></div>
         </div>
 
@@ -250,7 +250,7 @@
             flex-direction: column;
             justify-content: center;
             align-items: center;
-            color: #ffffff;
+            color:#00F0FF;
             padding: 25px;
             box-sizing: border-box;
             position: relative;
@@ -448,7 +448,7 @@
             border-bottom: 1px solid rgba(255, 255, 255, 0.4); 
             border-radius: 8px; 
             padding: 12px 16px; 
-            color: #ffffff; 
+            color:#00F0FF; 
             font-size: 13px; 
             text-align: left; 
             box-shadow: 0 0 6px rgba(255, 255, 255, 0.15); 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
-  <!-- A2-B1: Main Homepage -->
+  <!--   Main Homepage -->
   <url>
     <loc>https://yasirfaur.github.io/ciscoFlash/</loc>
     <lastmod>2026-09-19</lastmod>
@@ -9,7 +9,7 @@
     <priority>1.0</priority>
   </url>
 
-  <!-- A2-B1: Terms Pages -->
+  <!--   Terms Pages -->
   <url><loc>https://yasirfaur.github.io/ciscoFlash/terms/vlan.html</loc><priority>0.8</priority></url>
   <url><loc>https://yasirfaur.github.io/ciscoFlash/terms/wifi.html</loc><priority>0.8</priority></url>
   <url><loc>https://yasirfaur.github.io/ciscoFlash/terms/ieee.html</loc><priority>0.8</priority></url>

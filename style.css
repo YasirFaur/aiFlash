@@ -29,7 +29,7 @@ li::before {
 }
 
 li a {
-    width: 90px; 
+    width: 256px; 
     display: inline-block;
 }
 

@@ -1512,8 +1512,8 @@ function calculateFinalGrade(grade, actualTimeSeconds, plainTextLength, complexi
     const rawTimeScore = (expectedTimeSeconds / actualTimeSeconds) * 100;
     const timeScore = Math.min(100, Math.round(rawTimeScore));    
 
-    //   Calculate dual-metric final grade average
-    const finalGrade = Math.min(100, Math.round((grade + timeScore) / 2));
+    // calculate dual-metric final grade average with two decimal places
+    const finalGrade = Math.min(100, Math.round(((grade + timeScore) / 2) * 100) / 100);
 
     return {
         timeScore: timeScore,

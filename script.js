@@ -592,7 +592,7 @@ document.addEventListener("DOMContentLoaded", () => {
     try { initApp(); } catch (e) { console.error(e); }
 
     // 3. Apply inspection protection last
-    try { preventInspection(); } catch (e) { console.error(e); }
+    //try { preventInspection(); } catch (e) { console.error(e); }
 
     try { initTermsListAutoScroll(); } catch (e) { console.error(e); }
 

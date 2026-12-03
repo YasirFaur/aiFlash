@@ -84,6 +84,17 @@ header {
     border-radius: 6px;
 }
 
+/* Prevent image dragging and selection across browsers */
+img {
+  /* Disable dragging in WebKit browsers like Chrome and Edge */
+  -webkit-user-drag: none;
+  /* Disable text and image selection */
+  user-select: none;
+  -webkit-user-select: none;
+  /* Ignore mouse pointer events on images */
+  pointer-events: none;
+}
+
 /* Footer content centering */
 footer {
     text-align: center;

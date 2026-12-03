@@ -596,4 +596,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
     try { initTermsListAutoScroll(); } catch (e) { console.error(e); }
 
+    // Stop the default drag behavior for all images on the page
+    document.querySelectorAll('img').forEach(img => {
+    // Block the dragstart event when the user tries to drag an image
+    img.addEventListener('dragstart', e => e.preventDefault());
+    });
+
 });

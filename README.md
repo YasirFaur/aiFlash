@@ -58,6 +58,7 @@ Built with HTML, CSS and vanilla JavaScript. Hosted on GitHub Pages.
 ## Privacy
 
 The assessment asks for your name and email. Card data is sent to the project owner through [EmailJS](https://www.emailjs.com/).
+:!: Your data is not sold or published.
 
 ## Author
 

@@ -1207,14 +1207,14 @@ function downloadAchievementCard() {
         ctx.fillStyle = "#fff4b8";
         ctx.fillText(userName, 180 * scale, 142 * scale);
 
-        // 8. Card Title: has successfully completed
+        // 8. Card Title: has has mastered the term
         ctx.font = `800 ${16 * scale}px sans-serif`;
         ctx.letterSpacing = `${2 * scale}px`;
         ctx.strokeStyle = "#000000";
         ctx.lineWidth = 2 * scale;
-        ctx.strokeText("has successfully completed", 180 * scale, 172 * scale);
+        ctx.strokeText("has has mastered the term", 180 * scale, 172 * scale);
         ctx.fillStyle = "#ffd700";
-        ctx.fillText("has successfully completed", 180 * scale, 172 * scale);
+        ctx.fillText("has has mastered the term", 180 * scale, 172 * scale);
 
         // 9. Term Name
         ctx.font = `bold ${24 * scale}px sans-serif`;

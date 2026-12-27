@@ -1,55 +1,69 @@
-# ⚡ aiFlash — Edge AI Interactive Glossary & Learning System
+# ⚡ aiFlash
 
-Welcome to **aiFlash**. Exploring Artificial Intelligence and Edge AI comes with a massive wave of complex terms, metrics, and abbreviations that can feel overwhelming.
+**Edge AI Terms: Learn. Recall. Prove.**
 
-**aiFlash** simplifies Edge AI terminology and builds a structured learning mechanism to help learners and developers master each term individually—culminating in shareable achievement cards.
+An interactive glossary with more than 200 Edge AI terms, explained in simple English (B1). It helps you remember each term, not just read it.
 
----
+**[▶ Live Demo](https://yasirfaur.github.io/aiFlash/)**
 
-## 🧠 Interactive Learning Methodology
+## How It Works
 
-Instead of passive reading, every term goes through a **6-stage memorization, recall, and testing cycle** designed for a focused **15–20 minute study session**:
+Open a term, then use **Listen**, **Focus** or **Test Me** to practice.
+When you are ready, take the six-stage assessment:
 
-1. **Multi-Sensory Engagement:** Learners actively combine **sight (visual diagrams)**, **hearing (audio pronunciation/reading)**, and **active typing**.
-2. **High-Frequency Typing Practice:** During the memorization and recall stages, the learner interacts dozens of times by typing terms and definitions to build muscle memory and technical spelling accuracy.
-3. **Structured Retrieval & Testing:** Progressive recall checks verify true comprehension before unlocking mastery.
-4. **Shareable Achievement Cards:** Completing a term generates a motivational achievement card that learners can share with peers and professional networks.
+| Stage | Name | What you do |
+|---|---|---|
+| 1 | Listen | Hear and read the explanation |
+| 2 | Focus | Type the longest word, line by line |
+| 3 | Progressive Focus | Keep typing key words as the text gets shorter |
+| 4 | Cumulative Building | Type each new sentence as the text grows |
+| 5 | Multiple Choice | Pick the sentence that matches the term |
+| 6 | Fill in the Blank | Type the missing word |
 
----
+Finish all stages to get an **Achievement Card** with your name, grade, time and ID.
+The card records your practice. It is not an accredited certificate.
 
-## 🎯 Content & Visual Standards
+## Topics
 
-- **B1-Level Technical English:** Clear, concise 6-sentence explanations (~512 characters) tailored for practical engineering workflows.
-- **High-Contrast Visual Identity:** Custom widescreen diagrams (`2752×1536 px`) built with a dark navy and electric cyan palette (`#0A0915`, `#00F0FF`, `#00bceb`).
-- **Edge AI & MLOps Focus:** Practical connections between hardware constraints, embedded deployment, data pipelines, and AI governance.
+- **Hardware:** CPU, IC, Sensor Fusion, Accelerometer
+- **Embedded ML:** TinyML, Feature Extraction, Image Classification
+- **Data:** ETL, Data Cleaning, Bias, Overfitting
+- **MLOps:** CI/CD, OTA, Version Control
+- **Governance:** EU AI Act, GDPR, HIPAA
 
----
+## Run Locally
 
-## 📚 Covered Domains
+```bash
+git clone https://github.com/YasirFaur/aiFlash.git
+cd aiFlash
+python -m http.server 8000
+```
 
-- **Edge Hardware & Compute:** IC, CPU, Parallel Compute, Sensor Fusion, Accelerometer, Prototype
-- **Embedded ML & TinyML:** TinyML, Impulse, Feature Engineering, Feature Extraction, Time Series Data, Image Classification
-- **Data Pipelines & Quality:** ETL, Medallion Architecture, Data Cleaning, Noise, Bias, Overfitting
-- **MLOps & Deployment:** MLOps, CI (Continuous Integration), CD (Continuous Delivery), OTA (Over-the-Air), Automation, Version Control, Git, GitHub
-- **Connectivity & Scale:** 5G, Cloud AI, BLERP, AGI
-- **Governance & Compliance:** AI Governance, EU AI Act, GDPR, HIPAA
+Then open `http://localhost:8000`.
 
----
+## Project Structure
 
-## 🛠️ Tech Stack & Structure
+```
+index.html            Term index
+terms/                Term pages and the assessment
+images/               Term diagrams
+script.js             Listen and practice features
+Achievement_card.js   Assessment stages and card
+sentences.json        Sentences for multiple choice
+style.css             Styles
+```
 
-- **Frontend:** Semantic HTML5, CSS3, and Vanilla JavaScript
-- **Hosting:** GitHub Pages (`https://yasirfaur.github.io/aiFlash/`)
-- **Assets:** Minimalist technical illustrations watermarked with `aiFlash/YasirFaur`
+Built with HTML, CSS and vanilla JavaScript. Hosted on GitHub Pages.
 
----
+## Privacy
 
-## 👤 Author
+The assessment asks for your name and email. Card data is sent to the project owner through [EmailJS](https://www.emailjs.com/).
 
-Developed and maintained by **Yasir Faur** ([@YasirFaur](https://github.com/YasirFaur)) — Industrial Electronics Specialist & Embedded Systems Developer.
+## Author
 
----
+**Yasir Faur** ([@YasirFaur](https://github.com/YasirFaur)), Industrial Electronics Specialist and Embedded Systems Developer.
 
-## 📄 License
+## License
 
-This project is open for educational use and technical reference. All custom visual assets and curated glossary entries are © Yasir Faur.
+Source code: [MIT License](LICENSE).
+Term texts and images: © Yasir Faur. All rights reserved.

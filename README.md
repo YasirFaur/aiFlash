@@ -1,5 +1,8 @@
 # ⚡ aiFlash
 
+<p align="center">
+  <img src="images/aiFlash_AGI.PNG" alt="aiFlash Interface" width="100%">
+</p>
 **Edge AI Terms: Learn. Recall. Prove.**
 
 An interactive glossary with more than 200 Edge AI terms, explained in simple English (B1). It helps you remember each term, not just read it.

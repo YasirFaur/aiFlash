@@ -1,8 +1,10 @@
-# ⚡ aiFlash
 
 <p align="center">
   <img src="images/aiFlash_AGI.PNG" alt="aiFlash Interface" width="100%">
 </p>
+
+# ⚡ aiFlash
+
 **Edge AI Terms: Learn. Recall. Prove.**
 
 An interactive glossary with more than 200 Edge AI terms, explained in simple English (B1). It helps you remember each term, not just read it.
@@ -25,6 +27,11 @@ When you are ready, take the six-stage assessment:
 
 Finish all stages to get an **Achievement Card** with your name, grade, time and ID.
 The card records your practice. It is not an accredited certificate.
+
+
+<p align="center">
+  <img src="images/agi.png" alt="aiFlash Interface" width="100%">
+</p>
 
 ## Topics
 

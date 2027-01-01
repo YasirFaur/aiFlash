@@ -573,7 +573,37 @@ function mastety_card_button(){
     }
 }
 
-
+//listen for when the user leaves the browser window
+window.addEventListener('blur',function(){
+    //select the main term overview paragraph element
+    const overview = document.querySelector('p.term-overview');
+    //check if the overview exists and no warning is shown yet
+    if (overview && !document.querySelector('p.focus-warning')){
+        //creat a new paragraph element for the warning
+        const warning = document.createElement('p');
+        //add a css class to style and track the warning 
+        warning.className = 'focus-warning';
+        //set the text color to red
+        warning.style.color = '#ff4d4d';
+        //allow newline characters to break lines in css
+        warning.style.whiteSpace = 'pre-line';
+        //store the six focus alert messages inside an array
+        const alerts = [
+                        'Focus Alert: You read the words, but you may not understand what the text really means.\n Take a breath and reread.',
+                        'Focus Alert: It is harder to remember the ideas later if you do not pay attention now.\n Take a breath and reread.',
+                        'Focus Alert: You may lose the link between sentences and miss the main idea of the text.\n <br>Take a breath and reread.',
+                        'Focus Alert: You often need to read the same part again, so you finish more slowly.\n Take a breath and reread.',
+                        'Focus Alert: You can feel bored or frustrated, and you may want to stop reading the text.\n Take a breath and reread.',
+                        'Focus Alert: The text looks familiar, so you think you know it, but you really do not.\n Take a breath and reread.'
+        ];
+        //pick a random alert message from the array
+        const randomIndex = Math.floor(Math.random()*alerts.length);
+        //set the chosen warning message text inside the paragraph
+        warning.textContent = alerts[randomIndex];
+        //insert the warning paragraph right after the overview
+        overview.insertAdjacentElement('afterend', warning);
+    }
+});
 
 // Main event handler to initialize all functions
 document.addEventListener("DOMContentLoaded", () => {
